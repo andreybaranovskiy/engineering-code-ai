@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: What is the maximum length of a permanent link?\n\nExcerpts:\n\n[NQT-ELV-SPC-003 Rev 0, clause 4.2 Link length]\nNo permanent link shall exceed 90 m and no channel shall exceed 100 m.\n\n[NQT-ELV-SPC-003 Rev 1, clause 4.2 Link length]\nNo permanent link shall exceed 90 m and no channel shall exceed 100 m.\n\n[NQT-ELV-SPC-003 Rev 0, clause 4.2 Link length]\nNo permanent link shall exceed 90 m and no channel shall exceed 100 m.\n\n[NQT-ELV-SPC-003 Rev 0, clause 7.1 Testing]\nEvery permanent link shall be tested to its category with a level IIIe or better field tester. Every fibre core shall be tested in both directions.\n\n[NQT-ELV-SPC-003 Rev 0, clause 7.1 Testing]\nEvery permanent link shall be tested to its category with a level IIIe or better field tester. Every fibre core shall be tested in both directions.",
+ "retrieved": [
+  "docs/NQT-ELV-SPC-003_Rev0.txt#4.2",
+  "docs/NQT-ELV-SPC-003_Rev1.txt#4.2",
+  "site-copies/Structured cabling spec.txt#4.2",
+  "docs/NQT-ELV-SPC-003_Rev0.txt#7.1",
+  "site-copies/Structured cabling spec.txt#7.1"
+ ]
+}

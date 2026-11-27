@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: Can we use Wiegand readers?\n\nExcerpts:\n\n[NQT-ELV-SPC-002 Rev 1, clause 3.1 Readers]\nCard readers shall communicate with door controllers using OSDP version 2 with the secure channel enabled. Wiegand reader interfaces are not permitted.\n\n[NQT-ELV-SPC-002 Rev 1, clause 1 Scope]\nThis specification covers the access control system (ACS): card readers, door controllers, door hardware interfaces, credentials, the management server and its interfaces with the fire alarm and video surveillance systems.\n\n[NQT-ELV-SPC-001 Rev B, clause 1 Scope]\nThis specification covers the video surveillance system (VSS) for the administration and operations buildings, the gatehouse and the external yard perimeter, including cameras, network video recorders, storage, workstations and software.\n\n[NQT-ELV-SPC-001 Rev B, clause 2 Standards]\nThe VSS shall comply with IEC 62676-4 for application guidelines and with ONVIF Profiles S, G and T for interoperability between cameras and recorders.\n\n[NQT-ELV-SPC-001 Rev B, clause 7.1 Time synchronisation]\nAll cameras and recorders shall synchronise time by NTP from the OT network time servers defined in NQT-NET-SPC-020, with an accuracy of +/-100 ms.",
+ "retrieved": [
+  "docs/NQT-ELV-SPC-002_Rev1.txt#3.1",
+  "docs/NQT-ELV-SPC-002_Rev1.txt#1",
+  "docs/NQT-ELV-SPC-001_RevB.txt#1",
+  "docs/NQT-ELV-SPC-001_RevB.txt#2",
+  "docs/NQT-ELV-SPC-001_RevB.txt#7.1"
+ ]
+}

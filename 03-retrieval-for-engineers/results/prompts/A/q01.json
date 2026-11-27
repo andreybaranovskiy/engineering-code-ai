@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: How long do we have to keep CCTV footage?\n\nExcerpts:\n\n[NQT-ELV-SPC-001 Rev B, clause 5.2 Recording retention]\nRecordings from all cameras shall be retained for not less than 31 days at the frame rate and resolution given in 4.1.\n\n[NQT-ELV-SPC-001 Rev C, clause 5.2 Recording retention]\nRecordings from all cameras shall be retained for not less than 90 days at the frame rate and resolution given in 4.1.\n\n[NQT-ELV-SPC-001 Rev B, clause 5.3 Export of recordings]\nExported recordings shall be in H.265 or H.264 format with a digital watermark and an exported audit record identifying the operator, time and cameras.\n\n[NQT-ELV-SPC-001 Rev C, clause 5.3 Export of recordings]\nExported recordings shall be in H.265 or H.264 format with a digital watermark and an exported audit record identifying the operator, time and cameras.\n\n[NQT-ELV-SPC-001 Rev B, clause 5.1 Storage architecture]\nEach network video recorder shall use RAID 6 storage with one hot-spare disk. Loss of any two disks in an array shall not cause loss of recordings.",
+ "retrieved": [
+  "docs/NQT-ELV-SPC-001_RevB.txt#5.2",
+  "docs/NQT-ELV-SPC-001_RevC.txt#5.2",
+  "docs/NQT-ELV-SPC-001_RevB.txt#5.3",
+  "docs/NQT-ELV-SPC-001_RevC.txt#5.3",
+  "docs/NQT-ELV-SPC-001_RevB.txt#5.1"
+ ]
+}

@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"The required UPS autonomy in the IDF rooms is 60 minutes at full load.\", \"citations\": [{\"doc\": \"[NQT-TQ-017 Rev 0, clause R Response]\", \"rev\": \"Rev 0\", \"clause\": \"R Response\", \"quote\": \"UPS autonomy in each IDF shall be 60 minutes at full load.\"}, {\"doc\": \"[NQT-NET-SPC-020 Rev A, clause 5.1 UPS autonomy]\", \"rev\": \"Rev A\", \"clause\": \"5.1 UPS autonomy\", \"quote\": \"UPS autonomy shall be 30 minutes at full load in each IDF and 60 minutes at full load in the MDF and server room.\"}]}"
+}

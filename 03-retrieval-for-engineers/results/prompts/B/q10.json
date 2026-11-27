@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: How much battery backup do the door controllers need?\n\nExcerpts:\n\n[NQT-ELV-SPC-002 Rev 1, clause 5.1 Door controller power]\nEach door controller shall have a sealed lead-acid or lithium battery giving not less than 4 hours of standby operation, including powering the locks it controls.\n\n[NQT-TQ-017 Rev 0, clause Q Query]\nReference NQT-NET-SPC-020 Rev A clause 5.1. The ACS door controllers in the IDFs take their battery charging supply from the IDF UPS. A 30 minute IDF autonomy does not cover the evacuation and search period agreed with the employer. Please confirm the IDF UPS autonomy.\n\n[NQT-ELV-SPC-002 Rev 1, clause 1 Scope]\nThis specification covers the access control system (ACS): card readers, door controllers, door hardware interfaces, credentials, the management server and its interfaces with the fire alarm and video surveillance systems.\n\n[NQT-ELV-SPC-002 Rev 1, clause 3.1 Readers]\nCard readers shall communicate with door controllers using OSDP version 2 with the secure channel enabled. Wiegand reader interfaces are not permitted.\n\n[NQT-ELV-SPC-002 Rev 1, clause 4.2 Door alarms]\nA door forced alarm shall be raised immediately. A door held open alarm shall be raised after 30 seconds, adjustable per door.",
+ "retrieved": [
+  "docs/NQT-ELV-SPC-002_Rev1.txt#5.1",
+  "docs/NQT-TQ-017_Rev0.txt#Q",
+  "docs/NQT-ELV-SPC-002_Rev1.txt#1",
+  "docs/NQT-ELV-SPC-002_Rev1.txt#3.1",
+  "docs/NQT-ELV-SPC-002_Rev1.txt#4.2"
+ ]
+}

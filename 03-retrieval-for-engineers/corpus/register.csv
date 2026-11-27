@@ -1,0 +1,12 @@
+doc_no,title,type,rev,date,status,file,amends
+NQT-ELV-SPC-001,Video Surveillance System Specification,SPC,B,2026-03-02,Superseded,docs/NQT-ELV-SPC-001_RevB.txt,
+NQT-ELV-SPC-001,Video Surveillance System Specification,SPC,C,2026-07-14,Current,docs/NQT-ELV-SPC-001_RevC.txt,
+NQT-ELV-SPC-002,Access Control System Specification,SPC,1,2026-04-11,Current,docs/NQT-ELV-SPC-002_Rev1.txt,
+NQT-ELV-SPC-003,Structured Cabling System Specification,SPC,0,2026-01-15,Superseded,docs/NQT-ELV-SPC-003_Rev0.txt,
+NQT-ELV-SPC-003,Structured Cabling System Specification,SPC,1,2026-05-20,Current,docs/NQT-ELV-SPC-003_Rev1.txt,
+NQT-INS-SPC-010,Instrumentation General Specification,SPC,1,2026-02-09,Superseded,docs/NQT-INS-SPC-010_Rev1.txt,
+NQT-INS-SPC-010,Instrumentation General Specification,SPC,2,2026-06-30,Current,docs/NQT-INS-SPC-010_Rev2.txt,
+NQT-NET-SPC-020,OT Network and UPS Specification,SPC,A,2026-05-05,Current,docs/NQT-NET-SPC-020_RevA.txt,
+NQT-FAS-SPC-030,Fire Alarm Interfaces Specification,SPC,0,2026-06-02,Current,docs/NQT-FAS-SPC-030_Rev0.txt,
+NQT-TQ-017,Technical query: IDF UPS autonomy,TQ,0,2026-09-03,Approved,docs/NQT-TQ-017_Rev0.txt,NQT-NET-SPC-020|A|5.1
+NQT-TQ-019,Technical query: Category 6 in place of Category 6A,TQ,0,2026-09-18,Rejected,docs/NQT-TQ-019_Rev0.txt,NQT-ELV-SPC-003|1|4.1

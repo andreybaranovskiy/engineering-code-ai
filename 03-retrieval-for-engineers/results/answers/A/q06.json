@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"PTZ cameras are powered to IEEE 802.3bt Type 3.\", \"citations\": [{\"doc\": \"NQT-ELV-SPC-001\", \"rev\": \"B\", \"clause\": \"6.1 Power\", \"quote\": \"PTZ cameras shall be powered to IEEE 802.3bt Type 3.\"}, {\"doc\": \"NQT-ELV-SPC-001\", \"rev\": \"C\", \"clause\": \"6.1 Power\", \"quote\": \"PTZ cameras shall be powered to IEEE 802.3bt Type 3.\"}]}"
+}

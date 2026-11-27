@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"The accuracy required for camera time synchronisation is +/-100 ms.\", \"citations\": [{\"doc\": \"[NQT-ELV-SPC-001\", \"rev\": \"Rev C\", \"clause\": \"7.1 Time synchronisation\", \"quote\": \"All cameras and recorders shall synchronise time by NTP from the OT network time servers defined in NQT-NET-SPC-020, with an accuracy of +/-100 ms.\"}]}"
+}

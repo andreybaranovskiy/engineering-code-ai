@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"A 25-year manufacturer system warranty covering components and channel performance is needed on the cabling system.\", \"citations\": [{\"doc\": \"[NQT-ELV-SPC-003 Rev 1, clause 8.2 Warranty]\", \"rev\": \"1\", \"clause\": \"8.2 Warranty\", \"quote\": \"The installer shall provide a 25-year manufacturer system warranty covering components and channel performance.\"}]}"
+}

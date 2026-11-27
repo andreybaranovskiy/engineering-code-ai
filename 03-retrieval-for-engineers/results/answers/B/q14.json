@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"Each patch panel shall have at least 20% spare ports after the final installation.\", \"citations\": [{\"doc\": \"NQT-ELV-SPC-003\", \"rev\": \"Rev 1\", \"clause\": \"8.1 Spare capacity\", \"quote\": \"Each patch panel shall have at least 20 % spare ports after the final installation.\"}]}"
+}

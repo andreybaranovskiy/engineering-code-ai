@@ -1,0 +1,39 @@
+North Quay Container Terminal (NQT)
+NQT-ELV-SPC-001  Video Surveillance System Specification
+Revision B  |  2026-03-02
+
+1 Scope
+This specification covers the video surveillance system (VSS) for the administration and operations buildings, the gatehouse and the external yard perimeter, including cameras, network video recorders, storage, workstations and software.
+
+2 Standards
+The VSS shall comply with IEC 62676-4 for application guidelines and with ONVIF Profiles S, G and T for interoperability between cameras and recorders.
+
+3.1 Camera resolution
+All fixed cameras shall have a minimum resolution of 2 MP (1920 x 1080).
+
+3.2 Low-light performance
+Cameras covering external areas shall provide colour images at 0.05 lux and monochrome images at 0.005 lux, with integral infrared illumination effective to 50 m.
+
+3.3 Environmental protection
+External cameras shall be rated at least IP66 to IEC 60529 and IK10 to IEC 62262, and shall operate from -10 degC to +55 degC.
+
+4.1 Recording mode and frame rate
+All cameras shall record continuously at 12.5 frames per second at full resolution. Event-triggered recording alone is not acceptable.
+
+5.1 Storage architecture
+Each network video recorder shall use RAID 6 storage with one hot-spare disk. Loss of any two disks in an array shall not cause loss of recordings.
+
+5.2 Recording retention
+Recordings from all cameras shall be retained for not less than 31 days at the frame rate and resolution given in 4.1.
+
+5.3 Export of recordings
+Exported recordings shall be in H.265 or H.264 format with a digital watermark and an exported audit record identifying the operator, time and cameras.
+
+6.1 Power
+Fixed cameras shall be powered by PoE+ to IEEE 802.3at. PTZ cameras shall be powered to IEEE 802.3bt Type 3. Local power supplies at camera positions are not permitted.
+
+7.1 Time synchronisation
+All cameras and recorders shall synchronise time by NTP from the OT network time servers defined in NQT-NET-SPC-020, with an accuracy of +/-100 ms.
+
+8.1 Testing
+Factory acceptance testing shall cover a 10 % sample of each camera type. Site acceptance testing shall cover every camera, including recorded image quality at night.

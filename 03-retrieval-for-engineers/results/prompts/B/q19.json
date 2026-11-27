@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: How many calibration points are required for transmitters?\n\nExcerpts:\n\n[NQT-INS-SPC-010 Rev 2, clause 7.1 Calibration]\nEach transmitter shall be calibrated at five points (0, 25, 50, 75 and 100 % of range), rising and falling, with certificates traceable to national standards.\n\n[NQT-INS-SPC-010 Rev 2, clause 1 Scope]\nThis specification gives the general requirements for field instruments on the NQT fuel and utilities areas: signals, hazardous area protection, enclosures, cabling, calibration and tagging.\n\n[NQT-INS-SPC-010 Rev 2, clause 4.1 Signals]\nAnalogue transmitters shall use 4-20 mA with HART 7 superimposed.\n\n[NQT-INS-SPC-010 Rev 2, clause 4.2 Failure signalling]\nTransmitters shall signal failure to NAMUR NE 43: failure low at or below 3.6 mA and failure high at or above 21.0 mA. The failure direction shall be configured as stated on the instrument datasheet.\n\n[NQT-ELV-SPC-001 Rev C, clause 1 Scope]\nThis specification covers the video surveillance system (VSS) for the administration and operations buildings, the gatehouse and the external yard perimeter, including cameras, network video recorders, storage, workstations and software.",
+ "retrieved": [
+  "docs/NQT-INS-SPC-010_Rev2.txt#7.1",
+  "docs/NQT-INS-SPC-010_Rev2.txt#1",
+  "docs/NQT-INS-SPC-010_Rev2.txt#4.1",
+  "docs/NQT-INS-SPC-010_Rev2.txt#4.2",
+  "docs/NQT-ELV-SPC-001_RevC.txt#1"
+ ]
+}

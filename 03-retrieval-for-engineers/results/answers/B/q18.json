@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"Failure low is indicated at or below 3.6 mA.\", \"citations\": [{\"doc\": \"NQT-INS-SPC-010\", \"rev\": \"Rev 2\", \"clause\": \"4.2 Failure signalling\", \"quote\": \"Transmitters shall signal failure to NAMUR NE 43: failure low at or below 3.6 mA and failure high at or above 21.0 mA.\"}]}"
+}

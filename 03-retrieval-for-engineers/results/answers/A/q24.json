@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"Fire-resistant cable to BS EN 50200, classification PH120 is required for fire alarm interface circuits.\", \"citations\": [{\"doc\": \"[NQT-FAS-SPC-030 Rev 0\", \"rev\": \"0\", \"clause\": \"4.1 Interface cabling\", \"quote\": \"Interface circuits shall use fire-resistant cable to BS EN 50200, classification PH120.\"}]}"
+}

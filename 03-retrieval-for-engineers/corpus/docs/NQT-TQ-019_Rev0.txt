@@ -1,0 +1,9 @@
+North Quay Container Terminal (NQT)
+NQT-TQ-019  Technical query: Category 6 in place of Category 6A
+Revision 0  |  2026-09-18
+
+Q Query
+Reference NQT-ELV-SPC-003 Rev 1 clause 4.1. The contractor proposes Category 6 U/UTP horizontal cabling in place of Category 6A U/FTP, to reduce cost and containment size.
+
+R Response
+Rejected. Clause 4.1 stands: horizontal cabling shall be Category 6A U/FTP.

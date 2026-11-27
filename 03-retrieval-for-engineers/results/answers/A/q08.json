@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"Wiegand readers are not permitted.\", \"citations\": [{\"doc\": \"[NQT-ELV-SPC-002 Rev 1\", \"rev\": \"1\", \"clause\": \"3.1 Readers\", \"quote\": \"Card readers shall communicate with door controllers using OSDP version 2 with the secure channel enabled. Wiegand reader interfaces are not permitted.\"}]}"
+}

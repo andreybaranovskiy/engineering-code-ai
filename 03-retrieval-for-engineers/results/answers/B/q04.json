@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"RAID 6 storage with one hot-spare disk is required for the NVR disks.\", \"citations\": [{\"doc\": \"[NQT-ELV-SPC-001\", \"rev\": \"Rev C\", \"clause\": \"5.1 Storage architecture\", \"quote\": \"Each network video recorder shall use RAID 6 storage with one hot-spare disk.\"}]}"
+}

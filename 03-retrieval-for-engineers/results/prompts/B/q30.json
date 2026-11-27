@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: What colour must fibre patch cords be?\n\nExcerpts:\n\n[NQT-ELV-SPC-003 Rev 1, clause 5.1 Fibre backbone]\nThe backbone between the MDF and each IDF shall be OS2 single-mode fibre with a minimum of 24 cores.\n\n[NQT-ELV-SPC-003 Rev 1, clause 1 Scope]\nThis specification covers the structured cabling system (SCS): horizontal copper cabling, fibre backbone, telecom rooms (MDF and IDFs), patch panels, labelling and testing.\n\n[NQT-ELV-SPC-003 Rev 1, clause 7.1 Testing]\nEvery permanent link shall be tested to Category 6A with a level IIIe or better field tester. Every fibre core shall be tested in both directions at 1310 nm and 1550 nm.\n\n[NQT-ELV-SPC-003 Rev 1, clause 5.3 Fibre loss budget]\nThe loss budget shall be calculated with 0.4 dB/km at 1310 nm and 0.3 dB/km at 1550 nm, 0.5 dB per mated connector pair and 0.1 dB per splice.\n\n[NQT-ELV-SPC-003 Rev 1, clause 8.1 Spare capacity]\nEach patch panel shall have at least 20 % spare ports after the final installation.",
+ "retrieved": [
+  "docs/NQT-ELV-SPC-003_Rev1.txt#5.1",
+  "docs/NQT-ELV-SPC-003_Rev1.txt#1",
+  "docs/NQT-ELV-SPC-003_Rev1.txt#7.1",
+  "docs/NQT-ELV-SPC-003_Rev1.txt#5.3",
+  "docs/NQT-ELV-SPC-003_Rev1.txt#8.1"
+ ]
+}

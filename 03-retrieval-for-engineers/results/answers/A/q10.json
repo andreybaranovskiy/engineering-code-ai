@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"The door controllers need a battery backup of not less than 4 hours.\", \"citations\": [{\"doc\": \"[NQT-ELV-SPC-002 Rev 1\", \"rev\": \"1\", \"clause\": \"5.1 Door controller power\", \"quote\": \"Each door controller shall have a sealed lead-acid or lithium battery giving not less than 4 hours of standby operation, including powering the locks it controls.\"}]}"
+}

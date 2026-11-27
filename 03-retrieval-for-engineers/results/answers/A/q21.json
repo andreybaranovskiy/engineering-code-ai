@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"60 minutes at full load.\", \"citations\": [{\"doc\": \"[NQT-NET-SPC-020 Rev A\", \"rev\": \"A\", \"clause\": \"5.1 UPS autonomy\", \"quote\": \"UPS autonomy shall be 30 minutes at full load in each IDF and 60 minutes at full load in the MDF and server room.\"}, {\"doc\": \"[NQT-TQ-017 Rev 0\", \"rev\": \"0\", \"clause\": \"R Response\", \"quote\": \"Clause 5.1 is amended: UPS autonomy in each IDF shall be 60 minutes at full load.\"}]}"
+}

@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: What conductor size is the instrument signal cable?\n\nExcerpts:\n\n[NQT-INS-SPC-010 Rev 1, clause 6.2 Instrument cable]\nInstrument signal cable shall be individually and overall screened twisted pairs with 1.0 mm2 conductors.\n\n[NQT-INS-SPC-010 Rev 2, clause 6.2 Instrument cable]\nInstrument signal cable shall be individually and overall screened twisted pairs with 1.5 mm2 conductors.\n\n[NQT-INS-SPC-010 Rev 1, clause 4.2 Failure signalling]\nTransmitters shall signal failure to NAMUR NE 43: failure low at or below 3.6 mA and failure high at or above 21.0 mA. The failure direction shall be configured as stated on the instrument datasheet.\n\n[NQT-INS-SPC-010 Rev 2, clause 4.2 Failure signalling]\nTransmitters shall signal failure to NAMUR NE 43: failure low at or below 3.6 mA and failure high at or above 21.0 mA. The failure direction shall be configured as stated on the instrument datasheet.\n\n[NQT-INS-SPC-010 Rev 1, clause 8.1 Tagging]\nInstrument tags shall take the form <area>-<function><loop>, for example 100-PT-1001.",
+ "retrieved": [
+  "docs/NQT-INS-SPC-010_Rev1.txt#6.2",
+  "docs/NQT-INS-SPC-010_Rev2.txt#6.2",
+  "docs/NQT-INS-SPC-010_Rev1.txt#4.2",
+  "docs/NQT-INS-SPC-010_Rev2.txt#4.2",
+  "docs/NQT-INS-SPC-010_Rev1.txt#8.1"
+ ]
+}

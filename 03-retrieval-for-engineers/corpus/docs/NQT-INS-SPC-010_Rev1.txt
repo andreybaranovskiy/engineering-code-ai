@@ -1,0 +1,30 @@
+North Quay Container Terminal (NQT)
+NQT-INS-SPC-010  Instrumentation General Specification
+Revision 1  |  2026-02-09
+
+1 Scope
+This specification gives the general requirements for field instruments on the NQT fuel and utilities areas: signals, hazardous area protection, enclosures, cabling, calibration and tagging.
+
+4.1 Signals
+Analogue transmitters shall use 4-20 mA with HART 7 superimposed.
+
+4.2 Failure signalling
+Transmitters shall signal failure to NAMUR NE 43: failure low at or below 3.6 mA and failure high at or above 21.0 mA. The failure direction shall be configured as stated on the instrument datasheet.
+
+5.1 Hazardous areas
+Instruments in Zone 1 shall be Ex db or Ex ia. In Zone 2, Ex ec and Ex ic are also acceptable. Equipment group IIB, temperature class T3 as a minimum.
+
+5.2 Enclosures
+Field instrument enclosures shall be rated at least IP66 and IP67 to IEC 60529.
+
+6.1 Cable glands
+Cable glands for Ex db enclosures shall be barrier glands. Gland material shall be nickel-plated brass.
+
+6.2 Instrument cable
+Instrument signal cable shall be individually and overall screened twisted pairs with 1.0 mm2 conductors.
+
+7.1 Calibration
+Each transmitter shall be calibrated at five points (0, 25, 50, 75 and 100 % of range), rising and falling, with certificates traceable to national standards.
+
+8.1 Tagging
+Instrument tags shall take the form <area>-<function><loop>, for example 100-PT-1001.

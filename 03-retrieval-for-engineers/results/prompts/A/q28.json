@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: What accuracy is required for camera time synchronisation?\n\nExcerpts:\n\n[NQT-ELV-SPC-001 Rev B, clause 7.1 Time synchronisation]\nAll cameras and recorders shall synchronise time by NTP from the OT network time servers defined in NQT-NET-SPC-020, with an accuracy of +/-100 ms.\n\n[NQT-ELV-SPC-001 Rev C, clause 7.1 Time synchronisation]\nAll cameras and recorders shall synchronise time by NTP from the OT network time servers defined in NQT-NET-SPC-020, with an accuracy of +/-100 ms.\n\n[NQT-NET-SPC-020 Rev A, clause 6.1 Time servers]\nTwo GPS-disciplined NTP time servers (stratum 1) shall be installed in the MDF, one on each core switch.\n\n[NQT-NET-SPC-020 Rev A, clause 1 Scope]\nThis specification covers the OT network for building and security systems: switches, VLANs, firewalls, time servers and the UPS systems in the MDF and IDF rooms.\n\n[NQT-ELV-SPC-001 Rev B, clause 5.3 Export of recordings]\nExported recordings shall be in H.265 or H.264 format with a digital watermark and an exported audit record identifying the operator, time and cameras.",
+ "retrieved": [
+  "docs/NQT-ELV-SPC-001_RevB.txt#7.1",
+  "docs/NQT-ELV-SPC-001_RevC.txt#7.1",
+  "docs/NQT-NET-SPC-020_RevA.txt#6.1",
+  "docs/NQT-NET-SPC-020_RevA.txt#1",
+  "docs/NQT-ELV-SPC-001_RevB.txt#5.3"
+ ]
+}

@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"The instrument signal cable has 1.5 mm2 conductors.\", \"citations\": [{\"doc\": \"NQT-INS-SPC-010\", \"rev\": \"Rev 2\", \"clause\": \"6.2 Instrument cable\", \"quote\": \"Instrument signal cable shall be individually and overall screened twisted pairs with 1.5 mm2 conductors.\"}]}"
+}

@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"The fibre backbone between the MDF and each IDF requires a minimum of 24 cores.\", \"citations\": [{\"doc\": \"[NQT-ELV-SPC-003 Rev 1, clause 5.1 Fibre backbone]\", \"rev\": \"1\", \"clause\": \"5.1\", \"quote\": \"The backbone between the MDF and each IDF shall be OS2 single-mode fibre with a minimum of 24 cores.\"}]}"
+}

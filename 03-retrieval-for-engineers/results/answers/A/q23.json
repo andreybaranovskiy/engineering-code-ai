@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"Each edge switch must have at least 30% of its PoE budget remaining spare at design.\", \"citations\": [{\"doc\": \"[NQT-NET-SPC-020 Rev A, clause 4.1 Edge switches]\", \"rev\": \"A\", \"clause\": \"4.1 Edge switches\", \"quote\": \"At design, at least 30 % of each switch PoE budget shall remain spare.\"}]}"
+}

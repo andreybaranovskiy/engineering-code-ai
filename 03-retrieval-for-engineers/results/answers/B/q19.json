@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"Each transmitter shall be calibrated at five points (0, 25, 50, 75 and 100 % of range), rising and falling, with certificates traceable to national standards.\", \"citations\": [{\"doc\": \"[NQT-INS-SPC-010 Rev 2\", \"rev\": \"2\", \"clause\": \"7.1 Calibration\", \"quote\": \"Each transmitter shall be calibrated at five points (0, 25, 50, 75 and 100 % of range), rising and falling, with certificates traceable to national standards.\"}]}"
+}

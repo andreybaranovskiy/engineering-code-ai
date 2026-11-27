@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"Outdoor cameras need an IP66 rating and IK10 rating.\", \"citations\": [{\"doc\": \"[NQT-ELV-SPC-001\", \"rev\": \"Rev C\", \"clause\": \"3.3 Environmental protection\", \"quote\": \"External cameras shall be rated at least IP66 to IEC 60529 and IK10 to IEC 62262, and shall operate from -10 degC to +55 degC.\"}]}"
+}

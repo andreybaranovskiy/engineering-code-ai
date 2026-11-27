@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"No, the contractor cannot install Cat 6 instead of Cat 6A.\", \"citations\": [{\"doc\": \"NQT-TQ-019 Rev 0\", \"rev\": \"0\", \"clause\": \"R Response\", \"quote\": \"Rejected. Clause 4.1 stands: horizontal cabling shall be Category 6A U/FTP.\"}, {\"doc\": \"NQT-ELV-SPC-003 Rev 1\", \"rev\": \"1\", \"clause\": \"4.1 Horizontal cabling\", \"quote\": \"Horizontal cabling shall be Category 6A U/FTP with LSZH sheath. Category 6 cable is not acceptable.\"}]}"
+}

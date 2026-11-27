@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: What IP and IK rating do outdoor cameras need?\n\nExcerpts:\n\n[NQT-ELV-SPC-001 Rev C, clause 3.3 Environmental protection]\nExternal cameras shall be rated at least IP66 to IEC 60529 and IK10 to IEC 62262, and shall operate from -10 degC to +55 degC.\n\n[NQT-ELV-SPC-001 Rev C, clause 1 Scope]\nThis specification covers the video surveillance system (VSS) for the administration and operations buildings, the gatehouse and the external yard perimeter, including cameras, network video recorders, storage, workstations and software.\n\n[NQT-ELV-SPC-001 Rev C, clause 3.2 Low-light performance]\nCameras covering external areas shall provide colour images at 0.05 lux and monochrome images at 0.005 lux, with integral infrared illumination effective to 50 m.\n\n[NQT-ELV-SPC-002 Rev 1, clause 4.1 Door locking]\nExternal doors shall use fail-secure locks. Doors on escape routes shall use fail-safe locks that release on loss of power and on fire alarm.\n\n[NQT-ELV-SPC-001 Rev C, clause 6.1 Power]\nFixed cameras shall be powered by PoE+ to IEEE 802.3at. PTZ cameras shall be powered to IEEE 802.3bt Type 3. Local power supplies at camera positions are not permitted.",
+ "retrieved": [
+  "docs/NQT-ELV-SPC-001_RevC.txt#3.3",
+  "docs/NQT-ELV-SPC-001_RevC.txt#1",
+  "docs/NQT-ELV-SPC-001_RevC.txt#3.2",
+  "docs/NQT-ELV-SPC-002_Rev1.txt#4.1",
+  "docs/NQT-ELV-SPC-001_RevC.txt#6.1"
+ ]
+}

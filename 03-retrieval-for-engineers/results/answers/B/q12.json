@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"Category 6A U/FTP is specified for horizontal cabling.\", \"citations\": [{\"doc\": \"NQT-ELV-SPC-003\", \"rev\": \"Rev 1\", \"clause\": \"4.1 Horizontal cabling\", \"quote\": \"Horizontal cabling shall be Category 6A U/FTP with LSZH sheath.\"}]}"
+}

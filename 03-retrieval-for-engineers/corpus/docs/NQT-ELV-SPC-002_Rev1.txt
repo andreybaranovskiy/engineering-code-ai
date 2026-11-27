@@ -1,0 +1,27 @@
+North Quay Container Terminal (NQT)
+NQT-ELV-SPC-002  Access Control System Specification
+Revision 1  |  2026-04-11
+
+1 Scope
+This specification covers the access control system (ACS): card readers, door controllers, door hardware interfaces, credentials, the management server and its interfaces with the fire alarm and video surveillance systems.
+
+3.1 Readers
+Card readers shall communicate with door controllers using OSDP version 2 with the secure channel enabled. Wiegand reader interfaces are not permitted.
+
+3.2 Credentials
+Credentials shall be MIFARE DESFire EV3 cards using diversified keys held by the employer.
+
+4.1 Door locking
+External doors shall use fail-secure locks. Doors on escape routes shall use fail-safe locks that release on loss of power and on fire alarm.
+
+4.2 Door alarms
+A door forced alarm shall be raised immediately. A door held open alarm shall be raised after 30 seconds, adjustable per door.
+
+5.1 Door controller power
+Each door controller shall have a sealed lead-acid or lithium battery giving not less than 4 hours of standby operation, including powering the locks it controls.
+
+6.1 Fire alarm interface
+On a fire alarm, all doors on escape routes shall release within 1 second. The release shall be hard-wired from the fire alarm control panel to the door power supplies and shall not depend on the ACS network or software.
+
+7.1 Event log
+The management server shall keep the event log online for not less than 12 months and archive it for 7 years.

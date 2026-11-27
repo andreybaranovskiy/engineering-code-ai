@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: How many fibre cores are needed between the MDF and each IDF?\n\nExcerpts:\n\n[NQT-ELV-SPC-003 Rev 0, clause 5.1 Fibre backbone]\nThe backbone between the MDF and each IDF shall be OM4 multimode fibre with a minimum of 12 cores.\n\n[NQT-ELV-SPC-003 Rev 0, clause 5.1 Fibre backbone]\nThe backbone between the MDF and each IDF shall be OM4 multimode fibre with a minimum of 12 cores.\n\n[NQT-ELV-SPC-003 Rev 1, clause 5.1 Fibre backbone]\nThe backbone between the MDF and each IDF shall be OS2 single-mode fibre with a minimum of 24 cores.\n\n[NQT-ELV-SPC-003 Rev 0, clause 1 Scope]\nThis specification covers the structured cabling system (SCS): horizontal copper cabling, fibre backbone, telecom rooms (MDF and IDFs), patch panels, labelling and testing.\n\n[NQT-ELV-SPC-003 Rev 1, clause 1 Scope]\nThis specification covers the structured cabling system (SCS): horizontal copper cabling, fibre backbone, telecom rooms (MDF and IDFs), patch panels, labelling and testing.",
+ "retrieved": [
+  "docs/NQT-ELV-SPC-003_Rev0.txt#5.1",
+  "site-copies/Structured cabling spec.txt#5.1",
+  "docs/NQT-ELV-SPC-003_Rev1.txt#5.1",
+  "docs/NQT-ELV-SPC-003_Rev0.txt#1",
+  "docs/NQT-ELV-SPC-003_Rev1.txt#1"
+ ]
+}

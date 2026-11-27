@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: What size must the video wall monitors in the security control room be?\n\nExcerpts:\n\n[NQT-FAS-SPC-030 Rev 0, clause 3.2 Video surveillance interface]\nOn a fire alarm, cameras covering the alarm zone shall be called up on the security workstation through the BMS high-level interface. This interface is for information and is not part of any safety function.\n\n[NQT-NET-SPC-020 Rev A, clause 1 Scope]\nThis specification covers the OT network for building and security systems: switches, VLANs, firewalls, time servers and the UPS systems in the MDF and IDF rooms.\n\n[NQT-ELV-SPC-002 Rev 1, clause 1 Scope]\nThis specification covers the access control system (ACS): card readers, door controllers, door hardware interfaces, credentials, the management server and its interfaces with the fire alarm and video surveillance systems.\n\n[NQT-FAS-SPC-030 Rev 0, clause 3.1 Interface method]\nInterfaces from the fire alarm control panel to the ACS, BMS and HVAC shall be monitored volt-free contacts. Network interfaces shall be used for information only.\n\n[NQT-NET-SPC-020 Rev A, clause 3.2 IT/OT boundary]\nTraffic between the corporate IT network and the OT network shall pass through a DMZ. The target security level is SL 2 to IEC 62443-3-3.",
+ "retrieved": [
+  "docs/NQT-FAS-SPC-030_Rev0.txt#3.2",
+  "docs/NQT-NET-SPC-020_RevA.txt#1",
+  "docs/NQT-ELV-SPC-002_Rev1.txt#1",
+  "docs/NQT-FAS-SPC-030_Rev0.txt#3.1",
+  "docs/NQT-NET-SPC-020_RevA.txt#3.2"
+ ]
+}

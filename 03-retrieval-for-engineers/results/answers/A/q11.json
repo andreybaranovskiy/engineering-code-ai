@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"Escape route doors release within 1 second upon activation of the fire alarm.\", \"citations\": [{\"doc\": \"[NQT-ELV-SPC-002 Rev 1, clause 6.1 Fire alarm interface]\", \"rev\": \"1\", \"clause\": \"6.1 Fire alarm interface\", \"quote\": \"On a fire alarm, all doors on escape routes shall release within 1 second.\"}]}"
+}

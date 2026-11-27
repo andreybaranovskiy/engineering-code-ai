@@ -1,0 +1,24 @@
+North Quay Container Terminal (NQT)
+NQT-NET-SPC-020  OT Network and UPS Specification
+Revision A  |  2026-05-05
+
+1 Scope
+This specification covers the OT network for building and security systems: switches, VLANs, firewalls, time servers and the UPS systems in the MDF and IDF rooms.
+
+3.1 Segmentation
+The VSS, ACS, BMS and fire alarm graphics shall each be in their own VLAN. Routing between them shall pass through the OT firewall.
+
+3.2 IT/OT boundary
+Traffic between the corporate IT network and the OT network shall pass through a DMZ. The target security level is SL 2 to IEC 62443-3-3.
+
+4.1 Edge switches
+Edge switches shall be managed, support IEEE 802.3bt, and provide a PoE budget of at least 740 W per 48-port switch. At design, at least 30 % of each switch PoE budget shall remain spare.
+
+5.1 UPS autonomy
+UPS autonomy shall be 30 minutes at full load in each IDF and 60 minutes at full load in the MDF and server room.
+
+5.2 UPS type
+UPS units shall be online double-conversion. The MDF UPS shall be N+1 redundant.
+
+6.1 Time servers
+Two GPS-disciplined NTP time servers (stratum 1) shall be installed in the MDF, one on each core switch.

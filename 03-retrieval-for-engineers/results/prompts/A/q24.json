@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: What cable is required for fire alarm interface circuits?\n\nExcerpts:\n\n[NQT-FAS-SPC-030 Rev 0, clause 4.1 Interface cabling]\nInterface circuits shall use fire-resistant cable to BS EN 50200, classification PH120.\n\n[NQT-ELV-SPC-002 Rev 1, clause 6.1 Fire alarm interface]\nOn a fire alarm, all doors on escape routes shall release within 1 second. The release shall be hard-wired from the fire alarm control panel to the door power supplies and shall not depend on the ACS network or software.\n\n[NQT-FAS-SPC-030 Rev 0, clause 1 Scope]\nThis specification defines the interfaces between the fire alarm system (FAS) and other building systems. The fire alarm system itself is specified in NQT-FAS-SPC-031.\n\n[NQT-FAS-SPC-030 Rev 0, clause 3.1 Interface method]\nInterfaces from the fire alarm control panel to the ACS, BMS and HVAC shall be monitored volt-free contacts. Network interfaces shall be used for information only.\n\n[NQT-FAS-SPC-030 Rev 0, clause 3.2 Video surveillance interface]\nOn a fire alarm, cameras covering the alarm zone shall be called up on the security workstation through the BMS high-level interface. This interface is for information and is not part of any safety function.",
+ "retrieved": [
+  "docs/NQT-FAS-SPC-030_Rev0.txt#4.1",
+  "docs/NQT-ELV-SPC-002_Rev1.txt#6.1",
+  "docs/NQT-FAS-SPC-030_Rev0.txt#1",
+  "docs/NQT-FAS-SPC-030_Rev0.txt#3.1",
+  "docs/NQT-FAS-SPC-030_Rev0.txt#3.2"
+ ]
+}

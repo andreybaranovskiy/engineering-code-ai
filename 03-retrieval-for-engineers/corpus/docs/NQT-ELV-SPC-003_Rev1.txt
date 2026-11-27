@@ -1,0 +1,30 @@
+North Quay Container Terminal (NQT)
+NQT-ELV-SPC-003  Structured Cabling System Specification
+Revision 1  |  2026-05-20
+
+1 Scope
+This specification covers the structured cabling system (SCS): horizontal copper cabling, fibre backbone, telecom rooms (MDF and IDFs), patch panels, labelling and testing.
+
+4.1 Horizontal cabling
+Horizontal cabling shall be Category 6A U/FTP with LSZH sheath. Category 6 cable is not acceptable.
+
+4.2 Link length
+No permanent link shall exceed 90 m and no channel shall exceed 100 m.
+
+5.1 Fibre backbone
+The backbone between the MDF and each IDF shall be OS2 single-mode fibre with a minimum of 24 cores.
+
+5.3 Fibre loss budget
+The loss budget shall be calculated with 0.4 dB/km at 1310 nm and 0.3 dB/km at 1550 nm, 0.5 dB per mated connector pair and 0.1 dB per splice.
+
+6.1 Labelling
+Labelling shall follow ANSI/TIA-606-C. Each port label shall take the form <building>-<IDF>-<panel>-<port>, for example ADM-IDF02-PP03-17.
+
+7.1 Testing
+Every permanent link shall be tested to Category 6A with a level IIIe or better field tester. Every fibre core shall be tested in both directions at 1310 nm and 1550 nm.
+
+8.1 Spare capacity
+Each patch panel shall have at least 20 % spare ports after the final installation.
+
+8.2 Warranty
+The installer shall provide a 25-year manufacturer system warranty covering components and channel performance.

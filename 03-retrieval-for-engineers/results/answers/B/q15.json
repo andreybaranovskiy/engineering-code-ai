@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"The maximum length of a permanent link is 90 m.\", \"citations\": [{\"doc\": \"[NQT-ELV-SPC-003 Rev 1, clause 4.2 Link length]\", \"rev\": \"1\", \"clause\": \"4.2 Link length\", \"quote\": \"No permanent link shall exceed 90 m and no channel shall exceed 100 m.\"}]}"
+}

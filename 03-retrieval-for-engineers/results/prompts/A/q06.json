@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: How are the PTZ cameras powered?\n\nExcerpts:\n\n[NQT-ELV-SPC-001 Rev B, clause 6.1 Power]\nFixed cameras shall be powered by PoE+ to IEEE 802.3at. PTZ cameras shall be powered to IEEE 802.3bt Type 3. Local power supplies at camera positions are not permitted.\n\n[NQT-ELV-SPC-001 Rev C, clause 6.1 Power]\nFixed cameras shall be powered by PoE+ to IEEE 802.3at. PTZ cameras shall be powered to IEEE 802.3bt Type 3. Local power supplies at camera positions are not permitted.\n\n[NQT-ELV-SPC-001 Rev B, clause 3.1 Camera resolution]\nAll fixed cameras shall have a minimum resolution of 2 MP (1920 x 1080).\n\n[NQT-ELV-SPC-001 Rev C, clause 3.1 Camera resolution]\nAll fixed cameras shall have a minimum resolution of 4 MP (2560 x 1440).\n\n[NQT-ELV-SPC-001 Rev B, clause 5.2 Recording retention]\nRecordings from all cameras shall be retained for not less than 31 days at the frame rate and resolution given in 4.1.",
+ "retrieved": [
+  "docs/NQT-ELV-SPC-001_RevB.txt#6.1",
+  "docs/NQT-ELV-SPC-001_RevC.txt#6.1",
+  "docs/NQT-ELV-SPC-001_RevB.txt#3.1",
+  "docs/NQT-ELV-SPC-001_RevC.txt#3.1",
+  "docs/NQT-ELV-SPC-001_RevB.txt#5.2"
+ ]
+}

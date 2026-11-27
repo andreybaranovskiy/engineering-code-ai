@@ -1,0 +1,9 @@
+North Quay Container Terminal (NQT)
+NQT-TQ-017  Technical query: IDF UPS autonomy
+Revision 0  |  2026-09-03
+
+Q Query
+Reference NQT-NET-SPC-020 Rev A clause 5.1. The ACS door controllers in the IDFs take their battery charging supply from the IDF UPS. A 30 minute IDF autonomy does not cover the evacuation and search period agreed with the employer. Please confirm the IDF UPS autonomy.
+
+R Response
+Clause 5.1 is amended: UPS autonomy in each IDF shall be 60 minutes at full load. The MDF and server room remain at 60 minutes. The specification will be updated at its next revision.

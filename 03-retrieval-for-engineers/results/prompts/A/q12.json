@@ -1,0 +1,11 @@
+{
+ "system": "You answer engineering questions from project documents. Use only the excerpts given.\nEach excerpt starts with a label: [document number Rev X, clause N heading].\nRules:\n- Answer in one or two sentences.\n- Cite every clause you used: document number, revision and clause number exactly as in its label.\n- For each citation, copy the exact sentence you relied on, word for word, into \"quote\".\n- If excerpts disagree, use the latest revision and any approved amendment, and say so.\n- If the excerpts do not answer the question, answer \"Not stated in the documents provided.\" and give no citations.\nReply with JSON only, in this form:\n{\"answer\": \"...\", \"citations\": [{\"doc\": \"...\", \"rev\": \"...\", \"clause\": \"...\", \"quote\": \"...\"}]}",
+ "user": "Question: What category of copper cable is specified for horizontal cabling?\n\nExcerpts:\n\n[NQT-ELV-SPC-003 Rev 1, clause 4.1 Horizontal cabling]\nHorizontal cabling shall be Category 6A U/FTP with LSZH sheath. Category 6 cable is not acceptable.\n\n[NQT-ELV-SPC-003 Rev 0, clause 4.1 Horizontal cabling]\nHorizontal cabling shall be Category 6 U/UTP with LSZH sheath.\n\n[NQT-ELV-SPC-003 Rev 0, clause 4.1 Horizontal cabling]\nHorizontal cabling shall be Category 6 U/UTP with LSZH sheath.\n\n[NQT-TQ-019 Rev 0, clause R Response]\nRejected. Clause 4.1 stands: horizontal cabling shall be Category 6A U/FTP.\n\n[NQT-TQ-019 Rev 0, clause Q Query]\nReference NQT-ELV-SPC-003 Rev 1 clause 4.1. The contractor proposes Category 6 U/UTP horizontal cabling in place of Category 6A U/FTP, to reduce cost and containment size.",
+ "retrieved": [
+  "docs/NQT-ELV-SPC-003_Rev1.txt#4.1",
+  "docs/NQT-ELV-SPC-003_Rev0.txt#4.1",
+  "site-copies/Structured cabling spec.txt#4.1",
+  "docs/NQT-TQ-019_Rev0.txt#R",
+  "docs/NQT-TQ-019_Rev0.txt#Q"
+ ]
+}

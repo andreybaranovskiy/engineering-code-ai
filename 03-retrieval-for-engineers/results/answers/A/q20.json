@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"Ex ec and Ex ic are acceptable protection types for instruments in Zone 2.\", \"citations\": [{\"doc\": \"[NQT-INS-SPC-010 Rev 2, clause 5.1 Hazardous areas]\", \"rev\": \"2\", \"clause\": \"5.1 Hazardous areas\", \"quote\": \"In Zone 2, Ex ec and Ex ic are also acceptable.\"}]}"
+}

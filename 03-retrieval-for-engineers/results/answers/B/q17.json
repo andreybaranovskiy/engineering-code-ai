@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"answer\": \"The conductor size of the instrument signal cable is 1.5 mm\u00b2.\", \"citations\": [{\"doc\": \"[NQT-INS-SPC-010 Rev 2, clause 6.2 Instrument cable]\", \"rev\": \"2\", \"clause\": \"6.2\", \"quote\": \"Instrument signal cable shall be individually and overall screened twisted pairs with 1.5 mm2 conductors.\"}]}"
+}

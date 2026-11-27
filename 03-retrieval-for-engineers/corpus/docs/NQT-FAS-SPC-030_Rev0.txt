@@ -1,0 +1,18 @@
+North Quay Container Terminal (NQT)
+NQT-FAS-SPC-030  Fire Alarm Interfaces Specification
+Revision 0  |  2026-06-02
+
+1 Scope
+This specification defines the interfaces between the fire alarm system (FAS) and other building systems. The fire alarm system itself is specified in NQT-FAS-SPC-031.
+
+3.1 Interface method
+Interfaces from the fire alarm control panel to the ACS, BMS and HVAC shall be monitored volt-free contacts. Network interfaces shall be used for information only.
+
+3.2 Video surveillance interface
+On a fire alarm, cameras covering the alarm zone shall be called up on the security workstation through the BMS high-level interface. This interface is for information and is not part of any safety function.
+
+3.3 Cause and effect
+The fire alarm cause and effect matrix NQT-FAS-CE-001 governs every action. Where this specification and the matrix differ, the matrix prevails.
+
+4.1 Interface cabling
+Interface circuits shall use fire-resistant cable to BS EN 50200, classification PH120.
