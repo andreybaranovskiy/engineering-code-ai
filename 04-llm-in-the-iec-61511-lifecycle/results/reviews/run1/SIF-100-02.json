@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-100-02\", \"category\": \"setpoint\", \"issue\": \"Setpoints in SRS and C&E do not match. SRS has setpoints at 1350mm, while C&E shows 1450mm.\"}, {\"sif\": \"SIF-100-02\", \"category\": \"initiator\", \"issue\": \"Initiators in SRS use tags from different rows (100-LT-1005A and 100-LT-1005B), but C&E shows only one tag per row.\"}, {\"sif\": \"SIF-100-02\", \"category\": \"sil\", \"issue\": \"LOPA required RRF is 40, which corresponds to SIL 3 (RRF above 1000 up to 10000 = SIL 3), but the SRS specifies SIL 1.\"}]}"
+}

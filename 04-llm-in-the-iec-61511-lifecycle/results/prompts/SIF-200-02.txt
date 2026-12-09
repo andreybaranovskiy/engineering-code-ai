@@ -1,0 +1,57 @@
+SRS entry:
+{
+ "sif": "SIF-200-02",
+ "description": "Compressor K-200 discharge high-high pressure",
+ "hazard": "Overpressure of the discharge piping",
+ "initiators": [
+  {
+   "tag": "200-PT-2002A",
+   "trip": "HH",
+   "setpoint": 55,
+   "units": "barg"
+  },
+  {
+   "tag": "200-PT-2002B",
+   "trip": "HH",
+   "setpoint": 55,
+   "units": "barg"
+  },
+  {
+   "tag": "200-PT-2002C",
+   "trip": "HH",
+   "setpoint": 55,
+   "units": "barg"
+  }
+ ],
+ "voting": "2oo3",
+ "final_elements": [
+  {
+   "tag": "200-K-200",
+   "action": "stop"
+  },
+  {
+   "tag": "200-SDV-2002",
+   "action": "close"
+  }
+ ],
+ "sil": 2,
+ "response_time_s": 3,
+ "safe_state": "K-200 stopped; discharge SDV-2002 closed",
+ "bypass": "Not permitted in operation",
+ "reset": "Manual, after the initiating condition has cleared",
+ "proof_test_interval_months": 12
+}
+
+C&E rows for this SIF or its initiators:
+cause | sif | trip | setpoint | units | voting | bypass | note | 100-SDV-1001 | 100-SDV-1010 | 200-BDV-2006 | 200-K-200 | 200-SDV-2001 | 200-SDV-2002
+200-PT-2002A | SIF-200-02 | HH | 55 | barg | 2oo3 |  |  |  |  |  | S |  | C
+200-PT-2002B | SIF-200-02 | HH | 55 | barg | 2oo3 |  |  |  |  |  | S |  | C
+
+LOPA record:
+{"sif": "SIF-200-02", "required_rrf": "300", "process_safety_time_s": "10"}
+
+Instrument index rows:
+tag | service | lrv | urv | units
+200-PT-2002A | Compressor K-200 discharge pressure (trip) | 0 | 60 | barg
+200-PT-2002B | Compressor K-200 discharge pressure (trip) | 0 | 60 | barg
+200-PT-2002C | Compressor K-200 discharge pressure (trip) | 0 | 60 | barg

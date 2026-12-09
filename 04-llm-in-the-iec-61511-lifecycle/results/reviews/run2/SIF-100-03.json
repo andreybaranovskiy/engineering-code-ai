@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-100-03\", \"category\": \"initiators\", \"issue\": \"Inconsistent setpoint units. SRS states 'mm' while instrument index does not specify units.\"}, {\"sif\": \"SIF-100-03\", \"category\": \"sil\", \"issue\": \"LOPA required RRF is 200, which should be SIL 3 according to the given SIL bands, but SRS states SIL 2.\"}]}"
+}

@@ -1,0 +1,66 @@
+SRS entry:
+{
+ "sif": "SIF-200-06",
+ "description": "Confirmed gas in the compressor house",
+ "hazard": "Ignition of a gas release inside the compressor house",
+ "initiators": [
+  {
+   "tag": "200-GD-2006A",
+   "trip": "HH",
+   "setpoint": 20,
+   "units": "%LEL"
+  },
+  {
+   "tag": "200-GD-2006B",
+   "trip": "HH",
+   "setpoint": 20,
+   "units": "%LEL"
+  },
+  {
+   "tag": "200-GD-2006C",
+   "trip": "HH",
+   "setpoint": 20,
+   "units": "%LEL"
+  }
+ ],
+ "voting": "2oo3",
+ "final_elements": [
+  {
+   "tag": "200-K-200",
+   "action": "stop"
+  },
+  {
+   "tag": "200-SDV-2001",
+   "action": "close"
+  },
+  {
+   "tag": "200-SDV-2002",
+   "action": "close"
+  },
+  {
+   "tag": "200-BDV-2006",
+   "action": "open"
+  }
+ ],
+ "sil": 1,
+ "response_time_s": 10,
+ "safe_state": "K-200 stopped; suction and discharge SDVs closed; blowdown BDV-2006 open",
+ "bypass": "Not permitted in operation",
+ "reset": "Manual, after the initiating condition has cleared",
+ "proof_test_interval_months": 12
+}
+
+C&E rows for this SIF or its initiators:
+cause | sif | trip | setpoint | units | voting | bypass | note | 100-SDV-1001 | 100-SDV-1010 | 200-BDV-2006 | 200-K-200 | 200-SDV-2001 | 200-SDV-2002
+200-GD-2006A | SIF-200-06 | HH | 20 | %LEL | 2oo3 |  |  |  |  | O | S | C | C
+200-GD-2006B | SIF-200-06 | HH | 20 | %LEL | 2oo3 |  |  |  |  | O | S | C | C
+200-GD-2006C | SIF-200-06 | HH | 20 | %LEL | 2oo3 |  |  |  |  | O | S | C | C
+
+LOPA record:
+{"sif": "SIF-200-06", "required_rrf": "120", "process_safety_time_s": "30"}
+
+Instrument index rows:
+tag | service | lrv | urv | units
+200-GD-2006A | Compressor house gas detector | 0 | 100 | %LEL
+200-GD-2006B | Compressor house gas detector | 0 | 100 | %LEL
+200-GD-2006C | Compressor house gas detector | 0 | 100 | %LEL

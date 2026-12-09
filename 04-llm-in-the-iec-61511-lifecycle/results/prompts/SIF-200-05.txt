@@ -1,0 +1,44 @@
+SRS entry:
+{
+ "sif": "SIF-200-05",
+ "description": "Compressor K-200 lube oil low-low pressure",
+ "hazard": "Bearing failure and loss of containment at the seals",
+ "initiators": [
+  {
+   "tag": "200-PT-2005A",
+   "trip": "LL",
+   "setpoint": 1.2,
+   "units": "barg"
+  },
+  {
+   "tag": "200-PT-2005B",
+   "trip": "LL",
+   "setpoint": 1.2,
+   "units": "barg"
+  }
+ ],
+ "voting": "1oo2",
+ "final_elements": [
+  {
+   "tag": "200-K-200",
+   "action": "stop"
+  }
+ ],
+ "sil": 1,
+ "response_time_s": 3,
+ "safe_state": "K-200 stopped",
+ "bypass": "Not permitted in operation",
+ "reset": "Manual, after the initiating condition has cleared",
+ "proof_test_interval_months": 12
+}
+
+C&E rows for this SIF or its initiators:
+(none)
+
+LOPA record:
+{"sif": "SIF-200-05", "required_rrf": "60", "process_safety_time_s": "10"}
+
+Instrument index rows:
+tag | service | lrv | urv | units
+200-PT-2005A | Compressor K-200 lube oil pressure (trip) | 0 | 6 | barg
+200-PT-2005B | Compressor K-200 lube oil pressure (trip) | 0 | 6 | barg

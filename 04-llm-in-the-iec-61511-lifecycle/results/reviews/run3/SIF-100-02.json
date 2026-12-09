@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-100-02\", \"category\": \"setpoint\", \"issue\": \"Setpoint values in SRS and C&E do not match. SRS has 1350mm, while C&E has 1450mm.\"}, {\"sif\": \"SIF-100-02\", \"category\": \"response_time\", \"issue\": \"Response time specified in SRS (10 seconds) does not match the process safety time from LOPA (60 seconds).\"}]}"
+}

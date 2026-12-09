@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-100-05\", \"category\": \"missing_in_ce\", \"issue\": \"SIF not present in the C&E matrix.\"}, {\"sif\": \"SIF-200-02\", \"category\": \"not_in_srs\", \"issue\": \"C&E trip associated with SIF-200-02 is missing from the SRS.\"}]}"
+}

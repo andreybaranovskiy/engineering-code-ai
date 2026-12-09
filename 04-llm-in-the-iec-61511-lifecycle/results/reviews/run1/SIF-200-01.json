@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-200-01\", \"category\": \"initiator\", \"issue\": \"Incorrect trip condition. The SRS specifies LL, but the C&E and LOPA use HH.\"}, {\"sif\": \"SIF-200-01\", \"category\": \"range\", \"issue\": \"Range in instrument index is 0 to 10 barg, but units in SRS specify kPa(g). This could be a unit conversion error.\"}]}"
+}

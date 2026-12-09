@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-100-02\", \"category\": \"setpoint\", \"issue\": \"Setpoint values in SRS (1350 mm) do not match C&E (1450 mm)\"}, {\"sif\": \"SIF-100-02\", \"category\": \"initiators\", \"issue\": \"Tags of initiating elements in SRS (100-LT-1005A and 100-LT-1005B) do not match C&E rows\"}, {\"sif\": \"SIF-100-02\", \"category\": \"sil\", \"issue\": \"Calculated SIL based on LOPA RRF (40) is SIL 3, while SRS states SIL 1\"}]}"
+}

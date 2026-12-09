@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-200-04\", \"category\": \"setpoint\", \"issue\": \"Setpoints in the Initiators section are given as 1100 mm, but the instrument index shows LRV of 0 mm for both initiating tags.\"}]}"
+}

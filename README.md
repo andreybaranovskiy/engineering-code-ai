@@ -8,6 +8,8 @@ Articles: published every 4 weeks at [andreybaranovskiy.com/articles](https://an
 |---|---|---|---|
 | 01 | Your IO list is a database: engineering data as code | [`01-io-list-is-a-database`](01-io-list-is-a-database) | 10 Oct 2026 |
 | 02 | LLMs reading P&IDs and datasheets: a measured test | [`02-llms-reading-pids-and-datasheets`](02-llms-reading-pids-and-datasheets) | 7 Nov 2026 |
+| 03 | Retrieval for engineers: a project knowledge base that cites the clause | [`03-retrieval-for-engineers`](03-retrieval-for-engineers) | 27 Nov 2026 |
+| 04 | Where an LLM may sit in the IEC 61511 lifecycle, and where it must not | [`04-llm-in-the-iec-61511-lifecycle`](04-llm-in-the-iec-61511-lifecycle) | 2 Jan 2027 |
 
 ## Tools
 

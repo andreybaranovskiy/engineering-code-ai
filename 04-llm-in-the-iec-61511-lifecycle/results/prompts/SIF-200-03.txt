@@ -1,0 +1,46 @@
+SRS entry:
+{
+ "sif": "SIF-200-03",
+ "description": "Compressor K-200 discharge high-high temperature",
+ "hazard": "Damage to K-200 and discharge seal fire",
+ "initiators": [
+  {
+   "tag": "200-TT-2013A",
+   "trip": "HH",
+   "setpoint": 165,
+   "units": "degC"
+  },
+  {
+   "tag": "200-TT-2013B",
+   "trip": "HH",
+   "setpoint": 165,
+   "units": "degC"
+  }
+ ],
+ "voting": "1oo2",
+ "final_elements": [
+  {
+   "tag": "200-K-200",
+   "action": "stop"
+  }
+ ],
+ "sil": 1,
+ "response_time_s": 10,
+ "safe_state": "K-200 stopped",
+ "bypass": "Not permitted in operation",
+ "reset": "Manual, after the initiating condition has cleared",
+ "proof_test_interval_months": 12
+}
+
+C&E rows for this SIF or its initiators:
+cause | sif | trip | setpoint | units | voting | bypass | note | 100-SDV-1001 | 100-SDV-1010 | 200-BDV-2006 | 200-K-200 | 200-SDV-2001 | 200-SDV-2002
+200-TT-2013A | SIF-200-03 | HH | 165 | degC | 1oo2 |  | Alarm TAHH-2003 only |  |  |  |  |  | 
+200-TT-2013B | SIF-200-03 | HH | 165 | degC | 1oo2 |  | Alarm TAHH-2003 only |  |  |  |  |  | 
+
+LOPA record:
+{"sif": "SIF-200-03", "required_rrf": "50", "process_safety_time_s": "60"}
+
+Instrument index rows:
+tag | service | lrv | urv | units
+200-TT-2013A | Compressor K-200 suction temperature | 0 | 200 | degC
+200-TT-2013B | Compressor K-200 suction temperature | 0 | 200 | degC

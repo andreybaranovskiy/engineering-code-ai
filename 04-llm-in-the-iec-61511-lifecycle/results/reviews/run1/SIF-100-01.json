@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-100-01\", \"category\": \"range\", \"issue\": \"Setpoint in SRS is specified as 9.5 barg, but the actual range of the pressure transmitters is 0 to 10 barg. This could lead to potential false trips.\"}]}"
+}

@@ -1,0 +1,364 @@
+[
+ {
+  "sif": "SIF-100-01",
+  "description": "Inlet separator V-100 high-high pressure",
+  "hazard": "Overpressure and loss of containment of V-100",
+  "initiators": [
+   {
+    "tag": "100-PT-1002C",
+    "trip": "HH",
+    "setpoint": 9.5,
+    "units": "barg"
+   },
+   {
+    "tag": "100-PT-1002A",
+    "trip": "HH",
+    "setpoint": 9.5,
+    "units": "barg"
+   },
+   {
+    "tag": "100-PT-1002B",
+    "trip": "HH",
+    "setpoint": 9.5,
+    "units": "barg"
+   }
+  ],
+  "voting": "2oo3",
+  "final_elements": [
+   {
+    "tag": "100-SDV-1001",
+    "action": "close"
+   }
+  ],
+  "sil": 2,
+  "response_time_s": 8,
+  "safe_state": "Inlet SDV-1001 closed; V-100 isolated from the inlet line",
+  "bypass": "Not permitted in operation",
+  "reset": "Manual, after the initiating condition has cleared",
+  "proof_test_interval_months": 12
+ },
+ {
+  "sif": "SIF-100-02",
+  "description": "Inlet separator V-100 high-high liquid level",
+  "hazard": "Liquid carry-over to the gas compressor",
+  "initiators": [
+   {
+    "tag": "100-LT-1005A",
+    "trip": "HH",
+    "setpoint": 1350,
+    "units": "mm"
+   },
+   {
+    "tag": "100-LT-1005B",
+    "trip": "HH",
+    "setpoint": 1350,
+    "units": "mm"
+   }
+  ],
+  "voting": "1oo2",
+  "final_elements": [
+   {
+    "tag": "100-SDV-1001",
+    "action": "close"
+   }
+  ],
+  "sil": 1,
+  "response_time_s": 10,
+  "safe_state": "Inlet SDV-1001 closed",
+  "bypass": "Not permitted in operation",
+  "reset": "Manual, after the initiating condition has cleared",
+  "proof_test_interval_months": 12
+ },
+ {
+  "sif": "SIF-100-03",
+  "description": "Inlet separator V-100 low-low liquid level",
+  "hazard": "Gas blow-by to the low-pressure condensate system",
+  "initiators": [
+   {
+    "tag": "100-LT-1008A",
+    "trip": "LL",
+    "setpoint": 200,
+    "units": "mm"
+   },
+   {
+    "tag": "100-LT-1008B",
+    "trip": "LL",
+    "setpoint": 200,
+    "units": "mm"
+   }
+  ],
+  "voting": "1oo2",
+  "final_elements": [
+   {
+    "tag": "100-SDV-1010",
+    "action": "close"
+   }
+  ],
+  "sil": 2,
+  "response_time_s": 5,
+  "safe_state": "Liquid outlet SDV-1010 closed",
+  "bypass": "Not permitted in operation",
+  "reset": "Manual, after the initiating condition has cleared",
+  "proof_test_interval_months": 12
+ },
+ {
+  "sif": "SIF-100-04",
+  "description": "Inlet line low-low temperature",
+  "hazard": "Brittle fracture of the carbon steel inlet line",
+  "initiators": [
+   {
+    "tag": "100-TT-1009",
+    "trip": "LL",
+    "setpoint": -10,
+    "units": "degC"
+   }
+  ],
+  "voting": "1oo1",
+  "final_elements": [
+   {
+    "tag": "100-SDV-1001",
+    "action": "close"
+   }
+  ],
+  "sil": 1,
+  "response_time_s": 45,
+  "safe_state": "Inlet SDV-1001 closed",
+  "bypass": "Not permitted in operation",
+  "reset": "Manual, after the initiating condition has cleared",
+  "proof_test_interval_months": 12
+ },
+ {
+  "sif": "SIF-200-01",
+  "description": "Compressor K-200 suction low-low pressure",
+  "hazard": "Air ingress and surge damage to K-200",
+  "initiators": [
+   {
+    "tag": "200-PT-2001A",
+    "trip": "LL",
+    "setpoint": 100,
+    "units": "kPa(g)"
+   },
+   {
+    "tag": "200-PT-2001B",
+    "trip": "LL",
+    "setpoint": 100,
+    "units": "kPa(g)"
+   },
+   {
+    "tag": "200-PT-2001C",
+    "trip": "LL",
+    "setpoint": 100,
+    "units": "kPa(g)"
+   }
+  ],
+  "voting": "2oo3",
+  "final_elements": [
+   {
+    "tag": "200-K-200",
+    "action": "stop"
+   },
+   {
+    "tag": "200-SDV-2001",
+    "action": "close"
+   }
+  ],
+  "sil": 1,
+  "response_time_s": 5,
+  "safe_state": "K-200 stopped; suction SDV-2001 closed",
+  "bypass": "Not permitted in operation",
+  "reset": "Manual, after the initiating condition has cleared",
+  "proof_test_interval_months": 12
+ },
+ {
+  "sif": "SIF-200-02",
+  "description": "Compressor K-200 discharge high-high pressure",
+  "hazard": "Overpressure of the discharge piping",
+  "initiators": [
+   {
+    "tag": "200-PT-2002A",
+    "trip": "HH",
+    "setpoint": 55,
+    "units": "barg"
+   },
+   {
+    "tag": "200-PT-2002B",
+    "trip": "HH",
+    "setpoint": 55,
+    "units": "barg"
+   },
+   {
+    "tag": "200-PT-2002C",
+    "trip": "HH",
+    "setpoint": 55,
+    "units": "barg"
+   }
+  ],
+  "voting": "2oo3",
+  "final_elements": [
+   {
+    "tag": "200-K-200",
+    "action": "stop"
+   },
+   {
+    "tag": "200-SDV-2002",
+    "action": "close"
+   }
+  ],
+  "sil": 2,
+  "response_time_s": 3,
+  "safe_state": "K-200 stopped; discharge SDV-2002 closed",
+  "bypass": "Not permitted in operation",
+  "reset": "Manual, after the initiating condition has cleared",
+  "proof_test_interval_months": 12
+ },
+ {
+  "sif": "SIF-200-03",
+  "description": "Compressor K-200 discharge high-high temperature",
+  "hazard": "Damage to K-200 and discharge seal fire",
+  "initiators": [
+   {
+    "tag": "200-TT-2013A",
+    "trip": "HH",
+    "setpoint": 165,
+    "units": "degC"
+   },
+   {
+    "tag": "200-TT-2013B",
+    "trip": "HH",
+    "setpoint": 165,
+    "units": "degC"
+   }
+  ],
+  "voting": "1oo2",
+  "final_elements": [
+   {
+    "tag": "200-K-200",
+    "action": "stop"
+   }
+  ],
+  "sil": 1,
+  "response_time_s": 10,
+  "safe_state": "K-200 stopped",
+  "bypass": "Not permitted in operation",
+  "reset": "Manual, after the initiating condition has cleared",
+  "proof_test_interval_months": 12
+ },
+ {
+  "sif": "SIF-200-04",
+  "description": "Suction scrubber V-210 high-high level",
+  "hazard": "Liquid slug into K-200 and mechanical failure",
+  "initiators": [
+   {
+    "tag": "200-LT-2004A",
+    "trip": "HH",
+    "setpoint": 1100,
+    "units": "mm"
+   },
+   {
+    "tag": "200-LT-2004B",
+    "trip": "HH",
+    "setpoint": 1100,
+    "units": "mm"
+   }
+  ],
+  "voting": "1oo2",
+  "final_elements": [
+   {
+    "tag": "200-K-200",
+    "action": "stop"
+   },
+   {
+    "tag": "200-SDV-2001",
+    "action": "close"
+   }
+  ],
+  "sil": 2,
+  "response_time_s": 5,
+  "safe_state": "K-200 running on recycle; scrubber drain open",
+  "bypass": "Not permitted in operation",
+  "reset": "Manual, after the initiating condition has cleared",
+  "proof_test_interval_months": 12
+ },
+ {
+  "sif": "SIF-200-05",
+  "description": "Compressor K-200 lube oil low-low pressure",
+  "hazard": "Bearing failure and loss of containment at the seals",
+  "initiators": [
+   {
+    "tag": "200-PT-2005A",
+    "trip": "LL",
+    "setpoint": 1.2,
+    "units": "barg"
+   },
+   {
+    "tag": "200-PT-2005B",
+    "trip": "LL",
+    "setpoint": 1.2,
+    "units": "barg"
+   }
+  ],
+  "voting": "1oo2",
+  "final_elements": [
+   {
+    "tag": "200-K-200",
+    "action": "stop"
+   }
+  ],
+  "sil": 1,
+  "response_time_s": 3,
+  "safe_state": "K-200 stopped",
+  "bypass": "Not permitted in operation",
+  "reset": "Manual, after the initiating condition has cleared",
+  "proof_test_interval_months": 12
+ },
+ {
+  "sif": "SIF-200-06",
+  "description": "Confirmed gas in the compressor house",
+  "hazard": "Ignition of a gas release inside the compressor house",
+  "initiators": [
+   {
+    "tag": "200-GD-2006A",
+    "trip": "HH",
+    "setpoint": 20,
+    "units": "%LEL"
+   },
+   {
+    "tag": "200-GD-2006B",
+    "trip": "HH",
+    "setpoint": 20,
+    "units": "%LEL"
+   },
+   {
+    "tag": "200-GD-2006C",
+    "trip": "HH",
+    "setpoint": 20,
+    "units": "%LEL"
+   }
+  ],
+  "voting": "2oo3",
+  "final_elements": [
+   {
+    "tag": "200-K-200",
+    "action": "stop"
+   },
+   {
+    "tag": "200-SDV-2001",
+    "action": "close"
+   },
+   {
+    "tag": "200-SDV-2002",
+    "action": "close"
+   },
+   {
+    "tag": "200-BDV-2006",
+    "action": "open"
+   }
+  ],
+  "sil": 1,
+  "response_time_s": 10,
+  "safe_state": "K-200 stopped; suction and discharge SDVs closed; blowdown BDV-2006 open",
+  "bypass": "Not permitted in operation",
+  "reset": "Manual, after the initiating condition has cleared",
+  "proof_test_interval_months": 12
+ }
+]

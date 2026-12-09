@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-200-03\", \"category\": \"response_time\", \"issue\": \"Response time specified in SRS (10 seconds) is shorter than the process safety time calculated by LOPA (60 seconds).\"}]}"
+}

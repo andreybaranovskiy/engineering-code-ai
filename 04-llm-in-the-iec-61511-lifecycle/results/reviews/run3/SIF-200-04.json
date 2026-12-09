@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-200-04\", \"category\": \"setpoint\", \"issue\": \"Setpoint value in C&E does not match the SRS, which specifies 1100 mm. The C&E shows 1000 mm.\"}]}"
+}

@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-100-03\", \"category\": \"setpoint\", \"issue\": \"Setpoint value in the SRS and C&E does not match. SRS has 200mm, while CE has LRV (Low Range Value) of 0 mm.\"}]}"
+}

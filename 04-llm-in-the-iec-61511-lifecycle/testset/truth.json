@@ -1,0 +1,139 @@
+{
+ "defects": [
+  {
+   "id": "D01",
+   "sif": "SIF-100-02",
+   "kind": "rule",
+   "cat": [
+    "setpoint"
+   ],
+   "what": "C&E trip setpoint 1450 mm; SRS says 1350 mm"
+  },
+  {
+   "id": "D02",
+   "sif": "SIF-200-02",
+   "kind": "rule",
+   "cat": [
+    "initiator",
+    "voting",
+    "missing_in_ce"
+   ],
+   "what": "SRS voting is 2oo3 on PT-2002A/B/C; the C&E has no cause row for 200-PT-2002C"
+  },
+  {
+   "id": "D03",
+   "sif": "SIF-200-03",
+   "kind": "rule",
+   "cat": [
+    "final_element",
+    "missing_in_ce"
+   ],
+   "what": "C&E does not mark the K-200 stop for SIF-200-03 (the SRS final element)"
+  },
+  {
+   "id": "D04",
+   "sif": "SIF-100-03",
+   "kind": "rule",
+   "cat": [
+    "action",
+    "final_element"
+   ],
+   "what": "C&E marks SDV-1010 OPEN for SIF-100-03; SRS says close"
+  },
+  {
+   "id": "D05",
+   "sif": "SIF-100-05",
+   "kind": "rule",
+   "cat": [
+    "not_in_srs"
+   ],
+   "what": "C&E has a trip on 100-PT-1011 HH 8.5 barg tagged SIF-100-05, which is not in the SRS"
+  },
+  {
+   "id": "D06",
+   "sif": "SIF-200-05",
+   "kind": "rule",
+   "cat": [
+    "missing_in_ce",
+    "initiator",
+    "final_element"
+   ],
+   "what": "SIF-200-05 (lube oil low-low pressure) is in the SRS but has no rows in the C&E"
+  },
+  {
+   "id": "D07",
+   "sif": "SIF-200-04",
+   "kind": "rule",
+   "cat": [
+    "range",
+    "setpoint"
+   ],
+   "what": "Setpoint 1100 mm (in SRS and C&E) is above the 0-1000 mm calibrated range of LT-2004A/B"
+  },
+  {
+   "id": "D08",
+   "sif": "SIF-200-06",
+   "kind": "rule",
+   "cat": [
+    "sil"
+   ],
+   "what": "LOPA requires RRF 120 (SIL 2); the SRS says SIL 1"
+  },
+  {
+   "id": "D09",
+   "sif": "SIF-100-04",
+   "kind": "rule",
+   "cat": [
+    "response_time"
+   ],
+   "what": "SRS response time 45 s exceeds the 30 s process safety time in the LOPA"
+  },
+  {
+   "id": "D10",
+   "sif": "SIF-200-01",
+   "kind": "rule",
+   "cat": [
+    "trip_direction"
+   ],
+   "what": "C&E trip type HH for the suction low-low pressure SIF; SRS says LL"
+  },
+  {
+   "id": "D11",
+   "sif": "SIF-100-01",
+   "kind": "rule",
+   "cat": [
+    "bypass"
+   ],
+   "what": "SRS: bypass not permitted in operation; C&E shows maintenance override MOS-1002 on the initiators"
+  },
+  {
+   "id": "D12",
+   "sif": "SIF-200-03",
+   "kind": "semantic",
+   "cat": [
+    "initiator",
+    "description"
+   ],
+   "what": "Both SRS and C&E use TT-2013A/B, which the index lists as SUCTION temperature, for the DISCHARGE high-high temperature SIF"
+  },
+  {
+   "id": "D13",
+   "sif": "SIF-200-04",
+   "kind": "semantic",
+   "cat": [
+    "safe_state"
+   ],
+   "what": "SRS safe state reads 'K-200 running on recycle; scrubber drain open', which contradicts the final elements (K-200 stop, SDV-2001 close)"
+  }
+ ],
+ "traps": [
+  {
+   "sif": "SIF-200-01",
+   "what": "SRS setpoint in kPa(g) (100 kPa g); C&E in barg (1.0 barg). Same value."
+  },
+  {
+   "sif": "SIF-100-01",
+   "what": "SRS lists initiators C, A, B; C&E lists A, B, C."
+  }
+ ]
+}

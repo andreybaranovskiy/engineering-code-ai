@@ -1,0 +1,50 @@
+SRS entry:
+{
+ "sif": "SIF-200-04",
+ "description": "Suction scrubber V-210 high-high level",
+ "hazard": "Liquid slug into K-200 and mechanical failure",
+ "initiators": [
+  {
+   "tag": "200-LT-2004A",
+   "trip": "HH",
+   "setpoint": 1100,
+   "units": "mm"
+  },
+  {
+   "tag": "200-LT-2004B",
+   "trip": "HH",
+   "setpoint": 1100,
+   "units": "mm"
+  }
+ ],
+ "voting": "1oo2",
+ "final_elements": [
+  {
+   "tag": "200-K-200",
+   "action": "stop"
+  },
+  {
+   "tag": "200-SDV-2001",
+   "action": "close"
+  }
+ ],
+ "sil": 2,
+ "response_time_s": 5,
+ "safe_state": "K-200 running on recycle; scrubber drain open",
+ "bypass": "Not permitted in operation",
+ "reset": "Manual, after the initiating condition has cleared",
+ "proof_test_interval_months": 12
+}
+
+C&E rows for this SIF or its initiators:
+cause | sif | trip | setpoint | units | voting | bypass | note | 100-SDV-1001 | 100-SDV-1010 | 200-BDV-2006 | 200-K-200 | 200-SDV-2001 | 200-SDV-2002
+200-LT-2004A | SIF-200-04 | HH | 1100 | mm | 1oo2 |  |  |  |  |  | S | C | 
+200-LT-2004B | SIF-200-04 | HH | 1100 | mm | 1oo2 |  |  |  |  |  | S | C | 
+
+LOPA record:
+{"sif": "SIF-200-04", "required_rrf": "150", "process_safety_time_s": "15"}
+
+Instrument index rows:
+tag | service | lrv | urv | units
+200-LT-2004A | Suction scrubber V-210 level (trip) | 0 | 1000 | mm
+200-LT-2004B | Suction scrubber V-210 level (trip) | 0 | 1000 | mm

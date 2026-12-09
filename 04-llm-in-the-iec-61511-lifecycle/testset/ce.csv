@@ -1,0 +1,23 @@
+cause,sif,trip,setpoint,units,voting,bypass,note,100-SDV-1001,100-SDV-1010,200-BDV-2006,200-K-200,200-SDV-2001,200-SDV-2002
+,,,,,,,effect ->,Separator inlet shutdown valve,Separator liquid outlet shutdown valve,Compressor blowdown valve,Compressor K-200 main motor,Compressor suction shutdown valve,Compressor discharge shutdown valve
+100-PT-1002A,SIF-100-01,HH,9.5,barg,2oo3,MOS-1002,,C,,,,,
+100-PT-1002B,SIF-100-01,HH,9.5,barg,2oo3,MOS-1002,,C,,,,,
+100-PT-1002C,SIF-100-01,HH,9.5,barg,2oo3,MOS-1002,,C,,,,,
+100-LT-1005A,SIF-100-02,HH,1450,mm,1oo2,,,C,,,,,
+100-LT-1005B,SIF-100-02,HH,1450,mm,1oo2,,,C,,,,,
+100-LT-1008A,SIF-100-03,LL,200,mm,1oo2,,,,O,,,,
+100-LT-1008B,SIF-100-03,LL,200,mm,1oo2,,,,O,,,,
+100-TT-1009,SIF-100-04,LL,-10,degC,1oo1,,,C,,,,,
+200-PT-2001A,SIF-200-01,HH,1.0,barg,2oo3,,,,,,S,C,
+200-PT-2001B,SIF-200-01,HH,1.0,barg,2oo3,,,,,,S,C,
+200-PT-2001C,SIF-200-01,HH,1.0,barg,2oo3,,,,,,S,C,
+200-PT-2002A,SIF-200-02,HH,55,barg,2oo3,,,,,,S,,C
+200-PT-2002B,SIF-200-02,HH,55,barg,2oo3,,,,,,S,,C
+200-TT-2013A,SIF-200-03,HH,165,degC,1oo2,,Alarm TAHH-2003 only,,,,,,
+200-TT-2013B,SIF-200-03,HH,165,degC,1oo2,,Alarm TAHH-2003 only,,,,,,
+200-LT-2004A,SIF-200-04,HH,1100,mm,1oo2,,,,,,S,C,
+200-LT-2004B,SIF-200-04,HH,1100,mm,1oo2,,,,,,S,C,
+200-GD-2006A,SIF-200-06,HH,20,%LEL,2oo3,,,,,O,S,C,C
+200-GD-2006B,SIF-200-06,HH,20,%LEL,2oo3,,,,,O,S,C,C
+200-GD-2006C,SIF-200-06,HH,20,%LEL,2oo3,,,,,O,S,C,C
+100-PT-1011,SIF-100-05,HH,8.5,barg,1oo1,,,C,,,,,

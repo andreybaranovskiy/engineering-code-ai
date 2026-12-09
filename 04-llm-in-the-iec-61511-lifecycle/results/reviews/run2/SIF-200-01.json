@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-200-01\", \"category\": \"initiator\", \"issue\": \"Wrong trip condition in C&E. The SRS specifies LL, but the C&E uses HH.\"}, {\"sif\": \"SIF-200-01\", \"category\": \"sil\", \"issue\": \"The calculated SIL from LOPA should be 3, as the required RRF is 30, which falls in the range for SIL 3 (RRF > 1000). However, the SRS specifies SIL 1.\"}]}"
+}

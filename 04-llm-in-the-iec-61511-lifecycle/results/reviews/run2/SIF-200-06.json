@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-200-06\", \"category\": \"sil\", \"issue\": \"The SIL in the SRS (1) does not match the calculated SIL based on RRF from LOPA (2)}. The required RRF is 120, which corresponds to a SIL 2.\"}]}"
+}

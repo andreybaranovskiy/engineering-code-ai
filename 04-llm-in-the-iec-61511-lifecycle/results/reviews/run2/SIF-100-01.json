@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-100-01\", \"category\": \"setpoint\", \"issue\": \"Setpoint value in SRS is 9.5 barg, but the trip point in C&E and LOPA is set to HH (high-high), which typically implies a value above the normal operating range. The instrument index shows an upper range limit of 10 barg for these transmitters.\"}]}"
+}

@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-200-01\", \"category\": \"setpoint\", \"issue\": \"Setpoints in SRS are given in kPa(g), but in instrument index they are listed as barg. There is a mismatch.\"}, {\"sif\": \"SIF-200-01\", \"category\": \"sil\", \"issue\": \"Based on the LOPA required RRF of 30, the SIL should be 3, not 1 as stated in SRS.\"}]}"
+}

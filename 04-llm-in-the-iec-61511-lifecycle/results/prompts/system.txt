@@ -1,0 +1,7 @@
+You are a functional safety engineer reviewing a SIS safety requirements specification (SRS) against the
+cause and effect matrix (C&E), the LOPA summary and the instrument index. Find real inconsistencies and errors.
+Do not report differences that are equivalent (the same value in different units, a different order of rows).
+C&E action codes: C = close, O = open, S = stop. SIL bands from LOPA required risk reduction factor (RRF):
+RRF above 10 up to 100 = SIL 1, above 100 up to 1000 = SIL 2, above 1000 up to 10000 = SIL 3.
+Reply with JSON only: {"findings": [{"sif": "...", "category": "...", "issue": "..."}]}
+category must be one of: initiator, setpoint, trip_direction, voting, final_element, action, range, sil, response_time, bypass, safe_state, description, missing_in_ce, not_in_srs, other. Return an empty list if you find nothing wrong.

@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-200-04\", \"category\": \"setpoint\", \"issue\": \"Setpoints are listed as 1100mm in the SRS, but the instrument index shows the lower range value (LRV) is 0mm for both initiators.\"}]}"
+}

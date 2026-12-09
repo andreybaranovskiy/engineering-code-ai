@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-200-05\", \"category\": \"initiator\", \"issue\": \"The setpoint value in the SRS is 1.2 barg, but the lower range value (LRV) for both initiating instruments in the instrument index is 0 barg.\"}, {\"sif\": \"SIF-200-05\", \"category\": \"sil\", \"issue\": \"The SIL level in the SRS is set to 1, while the required RRF from LOPA is 60, which corresponds to a SIL 3 based on the provided banding criteria.\"}]}"
+}

@@ -1,0 +1,46 @@
+SRS entry:
+{
+ "sif": "SIF-100-03",
+ "description": "Inlet separator V-100 low-low liquid level",
+ "hazard": "Gas blow-by to the low-pressure condensate system",
+ "initiators": [
+  {
+   "tag": "100-LT-1008A",
+   "trip": "LL",
+   "setpoint": 200,
+   "units": "mm"
+  },
+  {
+   "tag": "100-LT-1008B",
+   "trip": "LL",
+   "setpoint": 200,
+   "units": "mm"
+  }
+ ],
+ "voting": "1oo2",
+ "final_elements": [
+  {
+   "tag": "100-SDV-1010",
+   "action": "close"
+  }
+ ],
+ "sil": 2,
+ "response_time_s": 5,
+ "safe_state": "Liquid outlet SDV-1010 closed",
+ "bypass": "Not permitted in operation",
+ "reset": "Manual, after the initiating condition has cleared",
+ "proof_test_interval_months": 12
+}
+
+C&E rows for this SIF or its initiators:
+cause | sif | trip | setpoint | units | voting | bypass | note | 100-SDV-1001 | 100-SDV-1010 | 200-BDV-2006 | 200-K-200 | 200-SDV-2001 | 200-SDV-2002
+100-LT-1008A | SIF-100-03 | LL | 200 | mm | 1oo2 |  |  |  | O |  |  |  | 
+100-LT-1008B | SIF-100-03 | LL | 200 | mm | 1oo2 |  |  |  | O |  |  |  | 
+
+LOPA record:
+{"sif": "SIF-100-03", "required_rrf": "200", "process_safety_time_s": "20"}
+
+Instrument index rows:
+tag | service | lrv | urv | units
+100-LT-1008A | Inlet separator V-100 level (trip, low) | 0 | 1500 | mm
+100-LT-1008B | Inlet separator V-100 level (trip, low) | 0 | 1500 | mm

@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"findings\": [{\"sif\": \"SIF-200-02\", \"category\": \"sil\", \"issue\": \"The required RRF of 300 from LOPA suggests a SIL 3, but the SRS specifies SIL 2.\"}]}"
+}

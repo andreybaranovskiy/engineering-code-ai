@@ -1,0 +1,38 @@
+SRS entry:
+{
+ "sif": "SIF-100-04",
+ "description": "Inlet line low-low temperature",
+ "hazard": "Brittle fracture of the carbon steel inlet line",
+ "initiators": [
+  {
+   "tag": "100-TT-1009",
+   "trip": "LL",
+   "setpoint": -10,
+   "units": "degC"
+  }
+ ],
+ "voting": "1oo1",
+ "final_elements": [
+  {
+   "tag": "100-SDV-1001",
+   "action": "close"
+  }
+ ],
+ "sil": 1,
+ "response_time_s": 45,
+ "safe_state": "Inlet SDV-1001 closed",
+ "bypass": "Not permitted in operation",
+ "reset": "Manual, after the initiating condition has cleared",
+ "proof_test_interval_months": 12
+}
+
+C&E rows for this SIF or its initiators:
+cause | sif | trip | setpoint | units | voting | bypass | note | 100-SDV-1001 | 100-SDV-1010 | 200-BDV-2006 | 200-K-200 | 200-SDV-2001 | 200-SDV-2002
+100-TT-1009 | SIF-100-04 | LL | -10 | degC | 1oo1 |  |  | C |  |  |  |  | 
+
+LOPA record:
+{"sif": "SIF-100-04", "required_rrf": "25", "process_safety_time_s": "30"}
+
+Instrument index rows:
+tag | service | lrv | urv | units
+100-TT-1009 | Inlet line temperature upstream of SDV-1001 | -40 | 60 | degC

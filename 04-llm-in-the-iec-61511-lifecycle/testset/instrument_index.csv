@@ -1,0 +1,27 @@
+tag,service,lrv,urv,units
+100-PT-1002A,Inlet separator V-100 pressure (trip),0,10,barg
+100-PT-1002B,Inlet separator V-100 pressure (trip),0,10,barg
+100-PT-1002C,Inlet separator V-100 pressure (trip),0,10,barg
+100-LT-1005A,"Inlet separator V-100 level (trip, high)",0,1500,mm
+100-LT-1005B,"Inlet separator V-100 level (trip, high)",0,1500,mm
+100-LT-1008A,"Inlet separator V-100 level (trip, low)",0,1500,mm
+100-LT-1008B,"Inlet separator V-100 level (trip, low)",0,1500,mm
+100-TT-1009,Inlet line temperature upstream of SDV-1001,-40,60,degC
+100-PT-1011,Inlet separator V-100 pressure (spare),0,10,barg
+200-PT-2001A,Compressor K-200 suction pressure (trip),0,10,barg
+200-PT-2001B,Compressor K-200 suction pressure (trip),0,10,barg
+200-PT-2001C,Compressor K-200 suction pressure (trip),0,10,barg
+200-PT-2002A,Compressor K-200 discharge pressure (trip),0,60,barg
+200-PT-2002B,Compressor K-200 discharge pressure (trip),0,60,barg
+200-PT-2002C,Compressor K-200 discharge pressure (trip),0,60,barg
+200-TT-2003A,Compressor K-200 discharge temperature (trip),0,200,degC
+200-TT-2003B,Compressor K-200 discharge temperature (trip),0,200,degC
+200-TT-2013A,Compressor K-200 suction temperature,0,200,degC
+200-TT-2013B,Compressor K-200 suction temperature,0,200,degC
+200-LT-2004A,Suction scrubber V-210 level (trip),0,1000,mm
+200-LT-2004B,Suction scrubber V-210 level (trip),0,1000,mm
+200-PT-2005A,Compressor K-200 lube oil pressure (trip),0,6,barg
+200-PT-2005B,Compressor K-200 lube oil pressure (trip),0,6,barg
+200-GD-2006A,Compressor house gas detector,0,100,%LEL
+200-GD-2006B,Compressor house gas detector,0,100,%LEL
+200-GD-2006C,Compressor house gas detector,0,100,%LEL

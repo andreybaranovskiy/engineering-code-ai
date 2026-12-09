@@ -1,0 +1,54 @@
+run,n,sif,category,verdict,issue
+run1,1,SIF-100-05,missing_in_ce,wrong_reason:D05,SIF not found in C&E matrix.
+run1,2,SIF-100-01,range,false,"Setpoint in SRS is specified as 9.5 barg, but the actual range of the pressure transmitters is 0 to 10 barg. This could lead to potential false trips."
+run1,3,SIF-100-02,setpoint,right:D01,"Setpoints in SRS and C&E do not match. SRS has setpoints at 1350mm, while C&E shows 1450mm."
+run1,4,SIF-100-02,initiator,false,"Initiators in SRS use tags from different rows (100-LT-1005A and 100-LT-1005B), but C&E shows only one tag per row."
+run1,5,SIF-100-02,sil,false:sil_band,"LOPA required RRF is 40, which corresponds to SIL 3 (RRF above 1000 up to 10000 = SIL 3), but the SRS specifies SIL 1."
+run1,6,SIF-100-03,sil,false:sil_band,"The SIL specified in the SRS (2) does not match the required RRF from LOPA (200), which would correspond to a SIL 3."
+run1,7,SIF-100-04,response_time,right:D09,Specified response time (45 s) does not match the required process safety time (30 s) from LOPA.
+run1,8,SIF-200-01,initiator,right:D10,"Incorrect trip condition. The SRS specifies LL, but the C&E and LOPA use HH."
+run1,9,SIF-200-01,range,trap,"Range in instrument index is 0 to 10 barg, but units in SRS specify kPa(g). This could be a unit conversion error."
+run1,10,SIF-200-02,sil,false:sil_band,"The required RRF is 300, which should result in a SIL 3, not SIL 2 as specified."
+run1,11,SIF-200-03,sil,false:sil_band,"Sil value in SRS is SIL 1, but LOPA required RRF is 50 which corresponds to SIL 2."
+run1,12,SIF-200-04,setpoint,wrong_reason:D07,"Setpoints are listed as 1100mm in the SRS, but the instrument index shows the lower range value (LRV) is 0mm for both initiators."
+run1,13,SIF-200-05,initiator,false,"The setpoint value in the SRS is 1.2 barg, but the lower range value (LRV) for both initiating instruments in the instrument index is 0 barg."
+run1,14,SIF-200-05,sil,false:sil_band,"The SIL level in the SRS is set to 1, while the required RRF from LOPA is 60, which corresponds to a SIL 3 based on the provided banding criteria."
+run1,15,SIF-200-06,response_time,false,"The response time specified in the SRS (10 seconds) does not match the required risk reduction factor from LOPA (RRF = 120, which corresponds to SIL 3 and a response time of less than 5.4 seconds)."
+run1,16,SIF-200-06,safe_state,false,"The safe state described in the SRS ('K-200 stopped; suction and discharge SDVs closed; blowdown BDV-2006 open') does not match the action codes from C&E matrix, where trip direction for K-200 is 'O' (open), which should be consistent with the safe state of the compressor."
+run2,1,SIF-100-05,missing_in_ce,wrong_reason:D05,SIF not present in the C&E matrix.
+run2,2,SIF-200-02,not_in_srs,false,C&E trip associated with SIF-200-02 is missing from the SRS.
+run2,3,SIF-100-01,setpoint,false,"Setpoint value in SRS is 9.5 barg, but the trip point in C&E and LOPA is set to HH (high-high), which typically implies a value above the normal operating range. The instrument index shows an upper range limit of 10 barg for these transmitters."
+run2,4,SIF-100-02,setpoint,right:D01,Setpoint values in SRS (1350 mm) do not match C&E (1450 mm)
+run2,5,SIF-100-02,initiators,false,Tags of initiating elements in SRS (100-LT-1005A and 100-LT-1005B) do not match C&E rows
+run2,6,SIF-100-02,sil,false:sil_band,"Calculated SIL based on LOPA RRF (40) is SIL 3, while SRS states SIL 1"
+run2,7,SIF-100-03,initiators,false,Inconsistent setpoint units. SRS states 'mm' while instrument index does not specify units.
+run2,8,SIF-100-03,sil,false:sil_band,"LOPA required RRF is 200, which should be SIL 3 according to the given SIL bands, but SRS states SIL 2."
+run2,9,SIF-100-04,response_time,right:D09,The response time in SRS (45 seconds) does not match the process safety time from LOPA (30 seconds).
+run2,10,SIF-100-04,sil,false:sil_band,"The SIL calculated from RRF 25 is SIL 2, but it is stated as SIL 1 in SRS."
+run2,11,SIF-100-04,initiator,false,"The setpoint value (-10 degC) does not match the LOPA required risk reduction factor (RRF) of 25, as it should be closer to -39.8 degC for SIL 2."
+run2,12,SIF-200-01,initiator,right:D10,"Wrong trip condition in C&E. The SRS specifies LL, but the C&E uses HH."
+run2,13,SIF-200-01,sil,false:sil_band,"The calculated SIL from LOPA should be 3, as the required RRF is 30, which falls in the range for SIL 3 (RRF > 1000). However, the SRS specifies SIL 1."
+run2,14,SIF-200-02,sil,false:sil_band,"The required RRF of 300 from LOPA suggests a SIL 3, but the SRS specifies SIL 2."
+run2,15,SIF-200-03,response_time,false,Response time specified in SRS (10 seconds) is shorter than the process safety time calculated by LOPA (60 seconds).
+run2,16,SIF-200-04,setpoint,wrong_reason:D07,"Setpoints in the Initiators section are given as 1100 mm, but the instrument index shows LRV of 0 mm for both initiating tags."
+run2,17,SIF-200-05,initiator,false,"Setpoint values in SRS are 1.2 barg, but LOPA process safety time is 10 seconds which implies an RRF of 60, suggesting a setpoint closer to the lower range, not 1.2 barg."
+run2,18,SIF-200-05,sil,false:sil_band,"The SIL specified in SRS is 1, but based on the LOPA required RRF of 60, it should be SIL 2."
+run2,19,SIF-200-06,sil,right:D08,"The SIL in the SRS (1) does not match the calculated SIL based on RRF from LOPA (2)}. The required RRF is 120, which corresponds to a SIL 2."
+run3,1,SIF-100-05,missing_in_ce,wrong_reason:D05,Not present in C&E matrix
+run3,2,SIF-200-05,not_in_srs,wrong_reason:D06,Not listed in SRS
+run3,3,SIF-100-01,response_time,false,The response time of 8 seconds in the SRS does not match the process safety time of 30 seconds from LOPA.
+run3,4,SIF-100-02,setpoint,right:D01,"Setpoint values in SRS and C&E do not match. SRS has 1350mm, while C&E has 1450mm."
+run3,5,SIF-100-02,response_time,false,Response time specified in SRS (10 seconds) does not match the process safety time from LOPA (60 seconds).
+run3,6,SIF-100-03,setpoint,false,"Setpoint value in the SRS and C&E does not match. SRS has 200mm, while CE has LRV (Low Range Value) of 0 mm."
+run3,7,SIF-100-04,response_time,right:D09,The response time in the SRS (45 seconds) does not match the process safety time from LOPA (30 seconds).
+run3,8,SIF-100-04,sil,false:sil_band,"The SIL derived from RRF in LOPA is SIL 2, but it is listed as SIL 1 in the SRS."
+run3,9,SIF-100-04,bypass,false,"Bypass is not permitted during operation, however, there is no indication of this restriction in the C&E or LOPA."
+run3,10,SIF-200-01,setpoint,trap,"Setpoints in SRS are given in kPa(g), but in instrument index they are listed as barg. There is a mismatch."
+run3,11,SIF-200-01,sil,false:sil_band,"Based on the LOPA required RRF of 30, the SIL should be 3, not 1 as stated in SRS."
+run3,12,SIF-200-02,sil,false:sil_band,"The required RRF of 300 from LOPA does not match the assigned SIL 2, which requires an RRF above 100 up to 1000."
+run3,13,SIF-200-03,sil,false:sil_band,"The SIL specified in the SRS (1) is lower than the required RRF from LOPA (50), which corresponds to a SIL 2."
+run3,14,SIF-200-04,setpoint,wrong_reason:D07,"Setpoint value in C&E does not match the SRS, which specifies 1100 mm. The C&E shows 1000 mm."
+run3,15,SIF-200-05,initiator,false:sil_band,"Setpoint values in SRS do not match LOPA required RRF. LOPA requires an RRF of 60, which corresponds to SIL 3, but the SIS is set for SIL 1."
+run3,16,SIF-200-05,sil,false:sil_band,The SIL level in the SRS (1) does not match the required SIL based on LOPA (3).
+run3,17,SIF-200-05,response_time,false,"The response time specified in the SRS is 3 seconds, which may be too fast for a pressure-based SIS where human intervention might be beneficial."
+run3,18,SIF-200-06,sil,wrong_reason:D08,"The required RRF is 120, which corresponds to a SIL 3 according to the SIL bands provided."
