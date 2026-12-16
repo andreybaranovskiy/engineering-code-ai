@@ -31,26 +31,32 @@ Missed: none.
 | model, run1: process-data fields | 60 | 46 | 6 | 2 | 5 | 1 | 2 | 14 |
 | model, run1: data-book fields | 100 | 79 | 11 | 1 | 0 | 9 | 6 | 22 |
 | pipeline, run1: code join + model for the data book | 160 | 136 | 11 | 1 | 0 | 12 | 6 | 22 |
+| model, run2: process-data fields | 60 | 41 | 9 | 2 | 7 | 1 | 0 | 12 |
+| model, run2: data-book fields | 100 | 79 | 11 | 3 | 0 | 7 | 8 | 25 |
+| pipeline, run2: code join + model for the data book | 160 | 136 | 11 | 3 | 0 | 10 | 8 | 25 |
+| model, same value in all 2 runs: data-book fields | 100 | 78 | 9 | 1 | 3 | 9 | 6 | 21 |
+| pipeline, consensus of 2 runs | 160 | 135 | 9 | 1 | 3 | 12 | 6 | 21 |
 
 ### The quote check, strict against by sentence (model, all eight fields)
 
 | run | proposed | correct rejected: strict | correct rejected: by sentence | wrong or invented rejected: strict | wrong or invented rejected: by sentence |
 |---|---|---|---|---|---|
 | run1 | 145 | 71 | 36 | 13 | 12 |
+| run2 | 145 | 66 | 37 | 21 | 17 |
 
-Model: qwen2.5:7b, local, through Ollama. Answers per run: run1 20 (0 unparsable).
+Model: qwen2.5:7b, local, through Ollama. Answers per run: run1 20 (0 unparsable), run2 20 (0 unparsable).
 
 ### Model verdicts per field, all runs together
 
 | field | correct | wrong | invented | missed | blank, right |
 |---|---|---|---|---|---|
-| fluid | 16 | 0 | 0 | 3 | 1 |
-| design_pressure_barg | 17 | 0 | 1 | 2 | 0 |
-| design_temp_degC | 13 | 6 | 1 | 0 | 0 |
-| lrv | 16 | 2 | 0 | 0 | 2 |
-| urv | 10 | 8 | 0 | 0 | 2 |
-| units | 17 | 1 | 1 | 0 | 1 |
-| process_connection | 19 | 0 | 0 | 0 | 1 |
-| wetted_material | 17 | 0 | 0 | 0 | 3 |
+| fluid | 28 | 1 | 0 | 9 | 2 |
+| design_pressure_barg | 33 | 2 | 2 | 3 | 0 |
+| design_temp_degC | 26 | 12 | 2 | 0 | 0 |
+| lrv | 32 | 4 | 1 | 0 | 3 |
+| urv | 20 | 16 | 1 | 0 | 3 |
+| units | 34 | 2 | 2 | 0 | 2 |
+| process_connection | 38 | 0 | 0 | 0 | 2 |
+| wetted_material | 34 | 0 | 0 | 0 | 6 |
 
 Every model cell, with its evidence and the gate's decision: `results/model_cells.csv`.

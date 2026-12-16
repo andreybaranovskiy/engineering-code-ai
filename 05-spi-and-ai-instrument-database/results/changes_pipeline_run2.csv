@@ -1,0 +1,151 @@
+tag,field,proposed_value,evidence,accepted,reasons
+200-PT-2001A,lrv,0,"vendor data book: Sensor limits -1 to 40 bar, converting -1 bar to barg is 0",no,evidence not found in the source
+200-PT-2001A,urv,10,vendor data book: Calibrated range 0 to 10 barg,yes,
+200-PT-2001A,units,barg,vendor data book: Calibrated in barg,no,evidence not found in the source
+200-PT-2001A,process_connection,1/2 in NPT,vendor data book: Process connection 1/2 in NPT female via 2-valve manifold,yes,
+200-PT-2001A,wetted_material,316L,vendor data book: Wetted parts 316L,yes,
+200-PT-2001A,fluid,Natural gas,process_data.csv: 200-PG-2001,yes,
+200-PT-2001A,design_pressure_barg,12,process_data.csv: 200-PG-2001,yes,
+200-PT-2001A,design_temp_degC,85,process_data.csv: 200-PG-2001,yes,
+200-PT-2001B,lrv,0,"Items 1-3. 200-PT-2001A, 200-PT-2001B, 200-PT-2001C. Gauge pressure transmitters, compressor suction. Calibrated range 0 to 10 barg.",yes,
+200-PT-2001B,urv,10,"Items 1-3. 200-PT-2001A, 200-PT-2001B, 200-PT-2001C. Gauge pressure transmitters, compressor suction. Calibrated range 0 to 10 barg.",yes,
+200-PT-2001B,units,barg,"Items 1-3. 200-PT-2001A, 200-PT-2001B, 200-PT-2001C. Gauge pressure transmitters, compressor suction. Calibrated range 0 to 10 barg.",yes,
+200-PT-2001B,process_connection,1/2 in NPT,"Items 1-3. 200-PT-2001A, 200-PT-2001B, 200-PT-2001C. Gauge pressure transmitters, compressor suction. Process connection 1/2 in NPT female via 2-valve manifold.",yes,
+200-PT-2001B,wetted_material,316L,"Items 1-3. 200-PT-2001A, 200-PT-2001B, 200-PT-2001C. Gauge pressure transmitters, compressor suction. Wetted parts 316L.",yes,
+200-PT-2001B,fluid,Natural gas,process_data.csv: 200-PG-2001,yes,
+200-PT-2001B,design_pressure_barg,12,process_data.csv: 200-PG-2001,yes,
+200-PT-2001B,design_temp_degC,85,process_data.csv: 200-PG-2001,yes,
+200-PT-2001C,lrv,0,Calibrated range 0 to 10 barg,yes,
+200-PT-2001C,urv,10,Calibrated range 0 to 10 barg,yes,
+200-PT-2001C,units,barg,Calibrated range 0 to 10 barg,yes,
+200-PT-2001C,process_connection,1/2 in NPT,Process connection 1/2 in NPT female via 2-valve manifold,yes,
+200-PT-2001C,wetted_material,316L,Wetted parts 316L,yes,
+200-PT-2001C,fluid,Natural gas,process_data.csv: 200-PG-2001,yes,
+200-PT-2001C,design_pressure_barg,12,process_data.csv: 200-PG-2001,yes,
+200-PT-2001C,design_temp_degC,85,process_data.csv: 200-PG-2001,yes,
+200-PT-2002A,lrv,0,"vendor data book: Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig.",yes,
+200-PT-2002A,urv,870,"vendor data book: Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig.",yes,
+200-PT-2002A,units,barg,design_pressure_barg is already in barg,no,evidence not found in the source
+200-PT-2002A,process_connection,1/2 in NPT,"vendor data book: Items 4-6 (200-PT-2002A/B/C), Connection 1/2 in NPT.",no,evidence not found in the source
+200-PT-2002A,wetted_material,Alloy C-276,"vendor data book: Items 4-6 (200-PT-2002A/B/C), Diaphragm and process flange Alloy C-276.",no,evidence not found in the source
+200-PT-2002A,fluid,Natural gas,process_data.csv: 200-PG-2002,yes,
+200-PT-2002A,design_pressure_barg,55,process_data.csv: 200-PG-2002,yes,
+200-PT-2002A,design_temp_degC,175,process_data.csv: 200-PG-2002,yes,
+200-PT-2002B,lrv,0,,no,evidence not found in the source
+200-PT-2002B,urv,870,"Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig.",yes,
+200-PT-2002B,units,barg,,no,evidence not found in the source
+200-PT-2002B,process_connection,1/2 in NPT,"Items 4-6 (200-PT-2002A/B/C), connection 1/2 in NPT.",no,evidence not found in the source
+200-PT-2002B,wetted_material,Alloy C-276,"Items 4-6 (200-PT-2002A/B/C), Diaphragm and process flange Alloy C-276.",no,evidence not found in the source
+200-PT-2002B,fluid,Natural gas,process_data.csv: 200-PG-2002,yes,
+200-PT-2002B,design_pressure_barg,55,process_data.csv: 200-PG-2002,yes,
+200-PT-2002B,design_temp_degC,175,process_data.csv: 200-PG-2002,yes,
+200-PT-2002C,lrv,0,"Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig.",yes,
+200-PT-2002C,urv,870,"Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig.",yes,
+200-PT-2002C,units,barg,,no,evidence not found in the source
+200-PT-2002C,process_connection,1/2 in NPT,"Items 4-6 (200-PT-2002A/B/C), Connection 1/2 in NPT.",no,evidence not found in the source
+200-PT-2002C,wetted_material,Alloy C-276,"Items 4-6 (200-PT-2002A/B/C), Diaphragm and process flange Alloy C-276.",no,evidence not found in the source
+200-PT-2002C,fluid,Natural gas,process_data.csv: 200-PG-2002,yes,
+200-PT-2002C,design_pressure_barg,55,process_data.csv: 200-PG-2002,yes,
+200-PT-2002C,design_temp_degC,175,process_data.csv: 200-PG-2002,yes,
+200-TT-2003A,lrv,32,Vendor data book states: configured 32 to 392 degF.,yes,
+200-TT-2003A,urv,392,Vendor data book states: configured 32 to 392 degF.,yes,
+200-TT-2003A,units,degC,Converted from degF (32 to 392) which is 0 to 200 degC.,no,evidence not found in the source
+200-TT-2003A,process_connection,DN50 PN100 flange,From the vendor data book: thermowell flanged DN50 PN100.,yes,
+200-TT-2003A,wetted_material,316L,From the vendor data book: thermowell material 316L.,yes,
+200-TT-2003A,fluid,Natural gas,process_data.csv: 200-PG-2002,yes,
+200-TT-2003A,design_pressure_barg,55,process_data.csv: 200-PG-2002,yes,
+200-TT-2003A,design_temp_degC,175,process_data.csv: 200-PG-2002,yes,
+200-TT-2003B,lrv,32,"From the vendor data book: configured 32 to 392 degF, LRV is 32 degF.",no,evidence not found in the source
+200-TT-2003B,urv,392,"From the vendor data book: configured 32 to 392 degF, URV is 392 degF.",no,evidence not found in the source
+200-TT-2003B,units,degC,"The upper and lower range values are in degF. Converting them: LRV = (32 - 32) / 1.8 = 0 degC; URV = (392 - 32) / 1.8 = 206.67 degC, but the configured temperature range is for a Pt100 element which directly measures in degC.",no,evidence not found in the source
+200-TT-2003B,process_connection,DN50 PN100 flange,From the vendor data book: Thermowell flanged DN50 PN100.,yes,
+200-TT-2003B,wetted_material,316L,From the vendor data book: thermowell material 316L.,yes,
+200-TT-2003B,fluid,Natural gas,process_data.csv: 200-PG-2002,yes,
+200-TT-2003B,design_pressure_barg,55,process_data.csv: 200-PG-2002,yes,
+200-TT-2003B,design_temp_degC,175,process_data.csv: 200-PG-2002,yes,
+200-LT-2004A,lrv,0,Items 9-10. Guided wave radar level transmitters 200-LT-2004A and 200-LT-2004B on suction scrubber V-210. Probe length 1400 mm. Measuring range 0-1000 mm referenced to the bottom nozzle.,yes,
+200-LT-2004A,urv,1000,Items 9-10. Guided wave radar level transmitters 200-LT-2004A and 200-LT-2004B on suction scrubber V-210. Probe length 1400 mm. Measuring range 0-1000 mm referenced to the bottom nozzle.,yes,
+200-LT-2004A,units,mm,,no,evidence not found in the source
+200-LT-2004A,process_connection,DN50 PN40 flange,Items 9-10. Guided wave radar level transmitters 200-LT-2004A and 200-LT-2004B on suction scrubber V-210. Probe length 1400 mm. Measuring range 0-1000 mm referenced to the bottom nozzle.,yes,
+200-LT-2004A,wetted_material,316L,Items 9-10. Guided wave radar level transmitters 200-LT-2004A and 200-LT-2004B on suction scrubber V-210. Probe length 1400 mm. Measuring range 0-1000 mm referenced to the bottom nozzle.,yes,
+200-LT-2004A,fluid,Natural gas / condensate,process_data.csv: V-210,yes,
+200-LT-2004A,design_pressure_barg,12,process_data.csv: V-210,yes,
+200-LT-2004A,design_temp_degC,85,process_data.csv: V-210,yes,
+200-LT-2004B,lrv,0,,no,evidence not found in the source
+200-LT-2004B,urv,1000,Items 9-10. Guided wave radar level transmitters 200-LT-2004A and 200-LT-2004B on suction scrubber V-210. Probe length 1400 mm. Measuring range 0-1000 mm referenced to the bottom nozzle.,yes,
+200-LT-2004B,units,mm,Items 9-10. Guided wave radar level transmitters 200-LT-2004A and 200-LT-2004B on suction scrubber V-210. Probe length 1400 mm. Measuring range 0-1000 mm referenced to the bottom nozzle.,yes,
+200-LT-2004B,process_connection,DN50 PN40 flange,Items 9-10. Guided wave radar level transmitters 200-LT-2004A and 200-LT-2004B on suction scrubber V-210. Probe length 1400 mm. Measuring range 0-1000 mm referenced to the bottom nozzle.,yes,
+200-LT-2004B,wetted_material,316L,Items 9-10. Guided wave radar level transmitters 200-LT-2004A and 200-LT-2004B on suction scrubber V-210. Probe length 1400 mm. Wetted parts 316L with PTFE seal.,yes,
+200-LT-2004B,fluid,Natural gas / condensate,process_data.csv: V-210,yes,
+200-LT-2004B,design_pressure_barg,12,process_data.csv: V-210,yes,
+200-LT-2004B,design_temp_degC,85,process_data.csv: V-210,yes,
+200-PT-2005A,lrv,0,"Items 11-12. 200-PT-2005A/B, lube oil header pressure: range 0 to 600 kPa(g)",yes,
+200-PT-2005A,urv,600,"Items 11-12. 200-PT-2005A/B, lube oil header pressure: range 0 to 600 kPa(g)",yes,
+200-PT-2005A,units,barg,,no,evidence not found in the source
+200-PT-2005A,process_connection,1/2 in NPT,"Items 11-12. 200-PT-2005A/B, lube oil header pressure: range 0 to 600 kPa(g)",yes,
+200-PT-2005A,wetted_material,316L,"Items 11-12. 200-PT-2005A/B, lube oil header pressure: range 0 to 600 kPa(g)",yes,
+200-PT-2005A,fluid,Lube oil,process_data.csv: 200-LO-2004,yes,
+200-PT-2005A,design_pressure_barg,10,process_data.csv: 200-LO-2004,yes,
+200-PT-2005A,design_temp_degC,90,process_data.csv: 200-LO-2004,yes,
+200-PT-2005B,lrv,0,"Items 11-12. 200-PT-2005A/B, lube oil header pressure: range 0 to 600 kPa(g)",yes,
+200-PT-2005B,urv,600,"Items 11-12. 200-PT-2005A/B, lube oil header pressure: range 0 to 600 kPa(g)",yes,
+200-PT-2005B,units,kPa,"Items 11-12. 200-PT-2005A/B, lube oil header pressure: range 0 to 600 kPa(g)",no,C04: units 'kPa' for a P measurement; C13: units 'kPa' are not in the project list
+200-PT-2005B,process_connection,1/2 in NPT,"Items 11-12. 200-PT-2005A/B, lube oil header pressure: connection 1/2 in NPT",no,evidence not found in the source
+200-PT-2005B,wetted_material,316L,"Items 11-12. 200-PT-2005A/B, lube oil header pressure: wetted parts 316L",no,evidence not found in the source
+200-PT-2005B,fluid,Lube oil,process_data.csv: 200-LO-2004,yes,
+200-PT-2005B,design_pressure_barg,10,process_data.csv: 200-LO-2004,yes,
+200-PT-2005B,design_temp_degC,90,process_data.csv: 200-LO-2004,yes,
+200-TT-2007,lrv,0,Item 13. 200-TT-2007 lube oil supply temperature. Range 0-100 degC.,yes,
+200-TT-2007,urv,100,Item 13. 200-TT-2007 lube oil supply temperature. Range 0-100 degC.,yes,
+200-TT-2007,units,degC,Item 13. 200-TT-2007 lube oil supply temperature. Range 0-100 degC.,yes,
+200-TT-2007,process_connection,1/2 in NPT,Item 13. 200-TT-2007 lube oil supply temperature. Thermowell threaded 1/2 in NPT.,yes,
+200-TT-2007,fluid,Lube oil,process_data.csv: 200-LO-2004,yes,
+200-TT-2007,design_pressure_barg,10,process_data.csv: 200-LO-2004,yes,
+200-TT-2007,design_temp_degC,90,process_data.csv: 200-LO-2004,yes,
+200-FT-2008,lrv,0,Vendor data book: Configured flow range 0 to 50 000 Sm3/h,yes,
+200-FT-2008,urv,80000,Vendor data book: meter capacity 0 to 80 000 Sm3/h,yes,
+200-FT-2008,units,Sm3/h,Vendor data book: Configured flow range 0 to 50 000 Sm3/h,yes,
+200-FT-2008,process_connection,DN80 PN100 flange,Vendor data book: End connections DN80 PN100 flanged,yes,
+200-FT-2008,wetted_material,Duplex 2205,Vendor data book: Body Duplex 2205,yes,
+200-FT-2008,fluid,Natural gas,process_data.csv: 200-PG-2006,yes,
+200-FT-2008,design_pressure_barg,55,process_data.csv: 200-PG-2006,yes,
+200-FT-2008,design_temp_degC,175,process_data.csv: 200-PG-2006,yes,
+200-TT-2009,lrv,0,Item 15. 200-TT-2009 discharge cooler outlet temperature. Range 0-100 degC.,yes,
+200-TT-2009,urv,100,Item 15. 200-TT-2009 discharge cooler outlet temperature. Range 0-100 degC.,yes,
+200-TT-2009,units,degC,Item 15. 200-TT-2009 discharge cooler outlet temperature. Range 0-100 degC.,yes,
+200-TT-2009,process_connection,DN50 PN100 flange,"Item 15. 200-TT-2009 discharge cooler outlet temperature. Thermowell DN50 PN100 flange, 316L.",yes,
+200-TT-2009,wetted_material,316L,"Item 15. 200-TT-2009 discharge cooler outlet temperature. Thermowell DN50 PN100 flange, 316L.",yes,
+200-TT-2009,fluid,Natural gas,process_data.csv: 200-PG-2006,yes,
+200-TT-2009,design_pressure_barg,55,process_data.csv: 200-PG-2006,yes,
+200-TT-2009,design_temp_degC,175,process_data.csv: 200-PG-2006,yes,
+200-PDT-2010,lrv,0,"Item 16. 200-PDT-2010 suction strainer differential pressure. Span 0-500 mbar, static pressure rating 160 bar.",yes,
+200-PDT-2010,urv,500,"Item 16. 200-PDT-2010 suction strainer differential pressure. Span 0-500 mbar, static pressure rating 160 bar.",yes,
+200-PDT-2010,units,mbar,"Item 16. 200-PDT-2010 suction strainer differential pressure. Span 0-500 mbar, static pressure rating 160 bar.",yes,
+200-PDT-2010,process_connection,1/2 in NPT,Item 16. 200-PDT-2010 suction strainer differential pressure. Connection 1/2 in NPT.,yes,
+200-PDT-2010,fluid,Natural gas,process_data.csv: 200-PG-2001,yes,
+200-PDT-2010,design_pressure_barg,12,process_data.csv: 200-PG-2001,yes,
+200-PDT-2010,design_temp_degC,85,process_data.csv: 200-PG-2001,yes,
+200-TT-2011,lrv,0,"Vendor data book: Item 17, range 0-100 degC",no,evidence not found in the source
+200-TT-2011,urv,100,"Vendor data book: Item 17, range 0-100 degC",no,evidence not found in the source
+200-TT-2011,units,degC,"Converted from vendor data book: Item 17, range 0-100 degC",no,evidence not found in the source
+200-TT-2011,process_connection,1/2 in NPT,Vendor data book: Item 17. 200-TT-2011 cooling water supply temperature: as item 15 (200-TT-2009) except thermowell material Titanium Gr 2 and process connection 1/2 in NPT.,yes,
+200-TT-2011,wetted_material,Titanium Gr 2,Vendor data book: Item 17. 200-TT-2011 cooling water supply temperature: as item 15 (200-TT-2009) except thermowell material Titanium Gr 2 and process connection 1/2 in NPT.,yes,
+200-TT-2011,fluid,Cooling water,process_data.csv: 200-CW-2005,yes,
+200-TT-2011,design_pressure_barg,10,process_data.csv: 200-CW-2005,yes,
+200-TT-2011,design_temp_degC,65,process_data.csv: 200-CW-2005,yes,
+200-PT-2012,lrv,0,Calculated from vendor data book: range to be set at site to suit the cooling water pumps,no,evidence not found in the source
+200-PT-2012,urv,16,Rev A range 0-16 barg is superseded in the vendor data book,no,evidence not found in the source
+200-PT-2012,units,barg,Vendor data book: range to be set at site to suit the cooling water pumps (implying units are barg),no,evidence not found in the source
+200-PT-2012,process_connection,1/2 in NPT,"Item 18. 200-PT-2012 cooling water supply pressure. Rev A range 0-16 barg is superseded: connection 1/2 in NPT, wetted parts 316L (vendor data book)",no,evidence not found in the source
+200-PT-2012,wetted_material,316L,"Item 18. 200-PT-2012 cooling water supply pressure. Rev A range 0-16 barg is superseded: connection 1/2 in NPT, wetted parts 316L (vendor data book)",no,evidence not found in the source
+200-PT-2012,fluid,Cooling water,process_data.csv: 200-CW-2005,yes,
+200-PT-2012,design_pressure_barg,10,process_data.csv: 200-CW-2005,yes,
+200-PT-2012,design_temp_degC,65,process_data.csv: 200-CW-2005,yes,
+200-LT-2013,lrv,0,,no,evidence not found in the source
+200-LT-2013,urv,800,Item 19. 200-LT-2013 lube oil tank T-220 level. Range 0-800 mm.,yes,
+200-LT-2013,units,mm,Item 19. 200-LT-2013 lube oil tank T-220 level. Range 0-800 mm.,yes,
+200-LT-2013,process_connection,DN50 PN16 flange,Item 19. 200-LT-2013 lube oil tank T-220 level. Flange DN50 PN16.,yes,
+200-LT-2013,wetted_material,316L,Item 19. 200-LT-2013 lube oil tank T-220 level. Wetted parts 316L.,yes,
+200-LT-2013,fluid,Lube oil,process_data.csv: T-220,yes,
+200-LT-2013,design_pressure_barg,0.5,process_data.csv: T-220,yes,
+200-LT-2013,design_temp_degC,90,process_data.csv: T-220,yes,

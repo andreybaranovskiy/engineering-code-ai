@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\n  \"tag\": \"200-PT-2001B\",\n  \"fields\": {\n    \"fluid\": {\"value\": \"Natural gas\", \"evidence\": \"200-PG-2001,Compressor K-200 suction,Natural gas,6.3,38,12,85\"},\n    \"design_pressure_barg\": {\"value\": 12, \"evidence\": \"200-PG-2001,Compressor K-200 suction,Natural gas,6.3,38,12,85\"},\n    \"design_temp_degC\": {\"value\": 85, \"evidence\": \"200-PG-2001,Compressor K-200 suction,Natural gas,6.3,38,12,85\"},\n    \"lrv\": {\"value\": 0, \"evidence\": \"Calibrated range 0 to 10 barg.\"},\n    \"urv\": {\"value\": 10, \"evidence\": \"Calibrated range 0 to 10 barg.\"},\n    \"units\": {\"value\": \"barg\", \"evidence\": null},\n    \"process_connection\": {\"value\": \"1/2 in NPT\", \"evidence\": \"Process connection 1/2 in NPT female via 2-valve manifold.\"},\n    \"wetted_material\": {\"value\": \"316L\", \"evidence\": \"Wetted parts 316L.\"}\n  }\n}"
+}
