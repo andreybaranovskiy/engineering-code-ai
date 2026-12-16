@@ -1,0 +1,38 @@
+tag,instrument_type,service,pid,line_or_equipment,system,io_type,lrv,urv,units,fluid,design_pressure_barg,design_temp_degC,process_connection,wetted_material
+100-PT-1001,Pressure transmitter,Inlet separator V-100 pressure,PID-100-001,V-100,DCS,AI,0,6,barg,Natural gas / condensate,12,85,1/2 in NPT,316L
+100-PT-1002A,Pressure transmitter,Inlet separator V-100 pressure (trip),PID-100-001,V100,SIS,AI,0,10,barg,Natural gas / condensate,12,85,1/2 in NPT,316L
+100-PT-1002B,Pressure transmitter,Inlet separator V-100 pressure (trip),PID-100-001,V-100,SIS,AI,0,10,barg,Natural gas / condensate,10,85,1/2 in NPT,316L
+100-PT-1002C,Pressure transmitter,Inlet separator V-100 pressure (trip),PID-100-001,V-100,DCS,AI,0,10,barg,Natural gas / condensate,12,85,1/2 in NPT,316L
+100-LT-1003,Level transmitter,Inlet separator V-100 level,PID-100-001,V-100,DCS,AI,0,1500,mm,Cooling water,12,85,DN50 PN40 flange,316L
+100-LT-1005A,Level transmitter,"Inlet separator V-100 level (trip, high)",PID-100-001,V-100,SIS,AI,0,1500,mm,natural gas / condensate,12,85,DN50 PN40 flange,316L
+100-LT-1005B,Level transmitter,"Inlet separator V-100 level (trip, high)",PID-100-001,V-100,SIS,AI,0,1500,mm,Natural gas / condensate,12,85,DN50 PN40 flange,316L
+100-TT-1009,Temperature transmitter,Inlet gas temperature,PID-100-001,100-PG-1001,DCS,AI,-40,30,degC,Natural gas,12,85,DN50 PN40 flange,316L
+100-FT-1010,Flow transmitter,Inlet gas flow,PID-100-001,100-PG-1001,DCS,AI,50000,0,Sm3/h,Natural gas,12,85,DN80 PN40 flange,Duplex 2205
+100-PDT-1012,Differential pressure transmitter,Inlet separator V-100 demister differential pressure,PID-100-001,V-100,DCS,AI,0,250,mbar,Natural gas / condensate,12,85,1/2 in NPT,316L
+100-PI-1013,Pressure gauge,Inlet separator V-100 local pressure,PID-100-001,V-110,,,0,16,barg,Natural gas / condensate,12,85,1/2 in NPT,316L
+100-TI-1014,Temperature gauge,Condensate outlet local temperature,PID-100-001,100-PL-1003,,,0,100,barg,Condensate,12,85,1/2 in NPT,316L
+100-FT-1015,Level transmitter,Condensate outlet flow,PID-100-001,100-PL-1003,DCS,AI,0,20,m3/h,Condensate,12,85,DN50 PN40 flange,316L
+100-XV-1017,On/off valve,Condensate outlet on/off valve,PID-100-001,100-PL-1003,DCS,AI,,,,Condensate,12,85,DN50 PN40 flange,316L
+100-PT-1018,Pressure transmitter,Inlet separator V-100 gas outlet pressure,PID-100-001,100-PG-1002,DCS,AI,0,10,barg,Natural gas,12,85,1/2 in NPT,316L
+100-PT-1018,Pressure transmitter,Inlet separator V-100 gas outlet pressure (duplicate of copied row),PID-100-001,100-PG-1002,DCS,AI,0,10,barg,Natural gas,12,85,1/2 in NPT,316L
+100-TT1019,Temperature transmitter,Inlet separator V-100 gas outlet temperature,PID-100-001,100-PG-1002,DCS,AI,0,100,degC,Natural gas,12,85,DN50 PN40 flange,316L
+200-PT-2001A,Pressure transmitter,Compressor K-200 suction pressure (trip),PID-200-001,200-PG-2001,SIS,AI,,,,,,,,
+200-PT-2001B,Pressure transmitter,Compressor K-200 suction pressure (trip),PID-200-001,200-PG-2001,SIS,AI,,,,,,,,
+200-PT-2001C,Pressure transmitter,Compressor K-200 suction pressure (trip),PID-200-001,200-PG-2001,SIS,AI,,,,,,,,
+200-PT-2002A,Pressure transmitter,Compressor K-200 discharge pressure (trip),PID-200-001,200-PG-2002,SIS,AI,,,,,,,,
+200-PT-2002B,Pressure transmitter,Compressor K-200 discharge pressure (trip),PID-200-001,200-PG-2002,SIS,AI,,,,,,,,
+200-PT-2002C,Pressure transmitter,Compressor K-200 discharge pressure (trip),PID-200-001,200-PG-2002,SIS,AI,,,,,,,,
+200-TT-2003A,Temperature transmitter,Compressor K-200 discharge temperature (trip),PID-200-001,200-PG-2002,SIS,AI,,,,,,,,
+200-TT-2003B,Temperature transmitter,Compressor K-200 discharge temperature (trip),PID-200-001,200-PG-2002,SIS,AI,,,,,,,,
+200-LT-2004A,Level transmitter,Suction scrubber V-210 level (trip),PID-200-001,V-210,SIS,AI,,,,,,,,
+200-LT-2004B,Level transmitter,Suction scrubber V-210 level (trip),PID-200-001,V-210,SIS,AI,,,,,,,,
+200-PT-2005A,Pressure transmitter,Compressor K-200 lube oil pressure (trip),PID-200-001,200-LO-2004,SIS,AI,,,,,,,,
+200-PT-2005B,Pressure transmitter,Compressor K-200 lube oil pressure (trip),PID-200-001,200-LO-2004,SIS,AI,,,,,,,,
+200-TT-2007,Temperature transmitter,Compressor K-200 lube oil supply temperature,PID-200-001,200-LO-2004,DCS,AI,,,,,,,,
+200-FT-2008,Flow transmitter,Compressor K-200 discharge gas flow,PID-200-001,200-PG-2006,DCS,AI,,,,,,,,
+200-TT-2009,Temperature transmitter,Discharge cooler outlet temperature,PID-200-001,200-PG-2006,DCS,AI,,,,,,,,
+200-PDT-2010,Differential pressure transmitter,Compressor K-200 suction strainer differential pressure,PID-200-001,200-PG-2001,DCS,AI,,,,,,,,
+200-TT-2011,Temperature transmitter,Cooling water supply temperature,PID-200-001,200 CW 2005,DCS,AI,,,,,,,,
+200-PT-2012,Pressure transmitter,Cooling water supply pressure,PID-200-001,200-CW-2005,DCS,AI,,,,,,,,
+200-LT-2013,Level transmitter,Lube oil tank T-220 level,PID-200-001,T-220,DCS,AI,,,,,,,,
+200-PI-2014,Pressure gauge,Compressor K-200 discharge local pressure,PID-200-001,,,,,,,,,,,

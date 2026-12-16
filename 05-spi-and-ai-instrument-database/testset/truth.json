@@ -1,0 +1,314 @@
+{
+ "part_a": {
+  "defects": [
+   {
+    "id": "K01",
+    "tag": "100-PT-1018",
+    "rule": "C01",
+    "what": "tag appears twice (a copied row with another service)"
+   },
+   {
+    "id": "K02",
+    "tag": "100-TT1019",
+    "rule": "C02",
+    "what": "tag typed without the second hyphen"
+   },
+   {
+    "id": "K03",
+    "tag": "100-FT-1015",
+    "rule": "C03",
+    "what": "FT tag with instrument type 'Level transmitter'"
+   },
+   {
+    "id": "K04",
+    "tag": "100-TI-1014",
+    "rule": "C04",
+    "what": "temperature gauge in barg"
+   },
+   {
+    "id": "K05",
+    "tag": "100-FT-1010",
+    "rule": "C05",
+    "what": "LRV 50000 above URV 0"
+   },
+   {
+    "id": "K06",
+    "tag": "100-PT-1001",
+    "rule": "C06",
+    "what": "range 0-6 barg; V-100 operates at 6.5 barg"
+   },
+   {
+    "id": "K07",
+    "tag": "100-PI-1013",
+    "rule": "C07",
+    "what": "equipment V-110 is not in the process data"
+   },
+   {
+    "id": "K08",
+    "tag": "100-LT-1003",
+    "rule": "C08",
+    "what": "fluid 'Cooling water' on V-100"
+   },
+   {
+    "id": "K09",
+    "tag": "100-PT-1002B",
+    "rule": "C09",
+    "what": "design pressure 10 barg; V-100 is 12 barg"
+   },
+   {
+    "id": "K10",
+    "tag": "100-XV-1017",
+    "rule": "C10",
+    "what": "on/off valve with IO type AI"
+   },
+   {
+    "id": "K11",
+    "tag": "100-PT-1002C",
+    "rule": "C11",
+    "what": "third trip transmitter on DCS, A and B on SIS"
+   },
+   {
+    "id": "K12",
+    "tag": "100-TT-1009",
+    "rule": "C06",
+    "what": "range -40 to 30 degC; inlet gas operates at 40 degC"
+   }
+  ],
+  "traps": [
+   {
+    "id": "T1",
+    "tag": "100-LT-1005A",
+    "what": "fluid typed in lower case: the same fluid"
+   },
+   {
+    "id": "T2",
+    "tag": "100-PI-1013",
+    "what": "local gauge with no IO type: correct, it has no IO"
+   },
+   {
+    "id": "T3",
+    "tag": "100-PDT-1012",
+    "what": "0-250 mbar range on a vessel at 6.5 barg: a differential range"
+   },
+   {
+    "id": "T4",
+    "tag": "100-PT-1002A",
+    "what": "equipment typed 'V100': the same equipment"
+   }
+  ]
+ },
+ "part_b": {
+  "fields": [
+   "fluid",
+   "design_pressure_barg",
+   "design_temp_degC",
+   "lrv",
+   "urv",
+   "units",
+   "process_connection",
+   "wetted_material"
+  ],
+  "cells": {
+   "200-PT-2001A": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 12,
+    "design_temp_degC": 85,
+    "lrv": 0,
+    "urv": 10,
+    "units": "barg",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": "316L"
+   },
+   "200-PT-2001B": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 12,
+    "design_temp_degC": 85,
+    "lrv": 0,
+    "urv": 10,
+    "units": "barg",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": "316L"
+   },
+   "200-PT-2001C": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 12,
+    "design_temp_degC": 85,
+    "lrv": 0,
+    "urv": 10,
+    "units": "barg",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": "316L"
+   },
+   "200-PT-2002A": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 55,
+    "design_temp_degC": 175,
+    "lrv": 0,
+    "urv": 60,
+    "units": "barg",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": "Alloy C-276"
+   },
+   "200-PT-2002B": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 55,
+    "design_temp_degC": 175,
+    "lrv": 0,
+    "urv": 60,
+    "units": "barg",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": "Alloy C-276"
+   },
+   "200-PT-2002C": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 55,
+    "design_temp_degC": 175,
+    "lrv": 0,
+    "urv": 60,
+    "units": "barg",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": "Alloy C-276"
+   },
+   "200-TT-2003A": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 55,
+    "design_temp_degC": 175,
+    "lrv": 0,
+    "urv": 200,
+    "units": "degC",
+    "process_connection": "DN50 PN100 flange",
+    "wetted_material": "316L"
+   },
+   "200-TT-2003B": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 55,
+    "design_temp_degC": 175,
+    "lrv": 0,
+    "urv": 200,
+    "units": "degC",
+    "process_connection": "DN50 PN100 flange",
+    "wetted_material": "316L"
+   },
+   "200-LT-2004A": {
+    "fluid": "Natural gas / condensate",
+    "design_pressure_barg": 12,
+    "design_temp_degC": 85,
+    "lrv": 0,
+    "urv": 1000,
+    "units": "mm",
+    "process_connection": "DN50 PN40 flange",
+    "wetted_material": "316L"
+   },
+   "200-LT-2004B": {
+    "fluid": "Natural gas / condensate",
+    "design_pressure_barg": 12,
+    "design_temp_degC": 85,
+    "lrv": 0,
+    "urv": 1000,
+    "units": "mm",
+    "process_connection": "DN50 PN40 flange",
+    "wetted_material": "316L"
+   },
+   "200-PT-2005A": {
+    "fluid": "Lube oil",
+    "design_pressure_barg": 10,
+    "design_temp_degC": 90,
+    "lrv": 0,
+    "urv": 6,
+    "units": "barg",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": "316L"
+   },
+   "200-PT-2005B": {
+    "fluid": "Lube oil",
+    "design_pressure_barg": 10,
+    "design_temp_degC": 90,
+    "lrv": 0,
+    "urv": 6,
+    "units": "barg",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": "316L"
+   },
+   "200-TT-2007": {
+    "fluid": "Lube oil",
+    "design_pressure_barg": 10,
+    "design_temp_degC": 90,
+    "lrv": 0,
+    "urv": 100,
+    "units": "degC",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": null
+   },
+   "200-FT-2008": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 55,
+    "design_temp_degC": 175,
+    "lrv": 0,
+    "urv": 50000,
+    "units": "Sm3/h",
+    "process_connection": "DN80 PN100 flange",
+    "wetted_material": "Duplex 2205"
+   },
+   "200-TT-2009": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 55,
+    "design_temp_degC": 175,
+    "lrv": 0,
+    "urv": 100,
+    "units": "degC",
+    "process_connection": "DN50 PN100 flange",
+    "wetted_material": "316L"
+   },
+   "200-PDT-2010": {
+    "fluid": "Natural gas",
+    "design_pressure_barg": 12,
+    "design_temp_degC": 85,
+    "lrv": 0,
+    "urv": 500,
+    "units": "mbar",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": null
+   },
+   "200-TT-2011": {
+    "fluid": "Cooling water",
+    "design_pressure_barg": 10,
+    "design_temp_degC": 65,
+    "lrv": 0,
+    "urv": 100,
+    "units": "degC",
+    "process_connection": "1/2 in NPT",
+    "wetted_material": "Titanium Gr 2"
+   },
+   "200-PT-2012": {
+    "fluid": "Cooling water",
+    "design_pressure_barg": 10,
+    "design_temp_degC": 65,
+    "lrv": null,
+    "urv": null,
+    "units": null,
+    "process_connection": "1/2 in NPT",
+    "wetted_material": "316L"
+   },
+   "200-LT-2013": {
+    "fluid": "Lube oil",
+    "design_pressure_barg": 0.5,
+    "design_temp_degC": 90,
+    "lrv": 0,
+    "urv": 800,
+    "units": "mm",
+    "process_connection": "DN50 PN16 flange",
+    "wetted_material": "316L"
+   },
+   "200-PI-2014": {
+    "fluid": null,
+    "design_pressure_barg": null,
+    "design_temp_degC": null,
+    "lrv": null,
+    "urv": null,
+    "units": null,
+    "process_connection": null,
+    "wetted_material": null
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+Instrument:
+{"tag": "200-PT-2002B", "instrument_type": "Pressure transmitter", "service": "Compressor K-200 discharge pressure (trip)", "line_or_equipment": "200-PG-2002"}
+
+Blank fields: fluid, design_pressure_barg, design_temp_degC, lrv, urv, units, process_connection, wetted_material
+
+Process data:
+id,description,fluid,op_pressure_barg,op_temp_degC,design_pressure_barg,design_temp_degC
+V-100,Inlet separator,Natural gas / condensate,6.5,38,12,85
+V-210,Compressor suction scrubber,Natural gas / condensate,6.3,38,12,85
+T-220,Lube oil tank,Lube oil,0.0,50,0.5,90
+100-PG-1001,Inlet gas to V-100,Natural gas,6.8,40,12,85
+100-PG-1002,V-100 gas outlet,Natural gas,6.5,38,12,85
+100-PL-1003,V-100 condensate outlet,Condensate,6.5,38,12,85
+200-PG-2001,Compressor K-200 suction,Natural gas,6.3,38,12,85
+200-PG-2002,Compressor K-200 discharge,Natural gas,42.0,135,55,175
+200-LO-2004,K-200 lube oil supply header,Lube oil,3.5,55,10,90
+200-CW-2005,Cooling water supply,Cooling water,4.0,32,10,65
+200-PG-2006,Discharge cooler outlet,Natural gas,41.0,50,55,175
+
+Vendor data book:
+Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig. Connection 1/2 in NPT. Diaphragm and process flange Alloy C-276. Accuracy +/-0.065 % of span.
