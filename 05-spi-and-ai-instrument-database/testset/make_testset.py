@@ -202,11 +202,11 @@ def main():
                            "process_connection": conn, "wetted_material": mat}
 
     with open(HERE / "index_export.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=COLS)
+        w = csv.DictWriter(f, fieldnames=COLS, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
     with open(HERE / "process_data.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["id", "description", "fluid", "op_pressure_barg", "op_temp_degC", "design_pressure_barg",
                     "design_temp_degC"])
         w.writerows(PROCESS)

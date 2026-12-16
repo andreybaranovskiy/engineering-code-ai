@@ -78,7 +78,11 @@ def load_runs():
             got = {k: v for k, v in got.items() if k in CELLS.get(f.stem, {})}
             if got:
                 props[f.stem] = got
-        runs[d.name] = {"props": props, "unparsed": bad, "files": len(list(d.glob("*.json"))), "model": model}
+        n = len(list(d.glob("*.json")))
+        if n < len(CELLS):          # an unfinished run is not scored: its missing answers would count as 'missed'
+            print(f"{d.name}: {n} of {len(CELLS)} answers, not scored yet")
+            continue
+        runs[d.name] = {"props": props, "unparsed": bad, "files": n, "model": model}
     return runs
 
 
@@ -204,7 +208,7 @@ def main():
               "| field | " + " | ".join(cols) + " |", "|---|" + "---|" * len(cols)]
         L += [f"| {f} | " + " | ".join(str(per_field[f][c]) for c in cols) + " |" for f in FIELDS]
         with open(RES / "model_cells.csv", "w", newline="", encoding="utf-8") as fh:
-            w = csv.writer(fh)
+            w = csv.writer(fh, lineterminator="\n")
             w.writerow(["run", "tag", "field", "proposed", "truth", "verdict", "evidence", "gate", "reasons"])
             w.writerows(cells_rows)
     L += ["", "Every model cell, with its evidence and the gate's decision: `results/model_cells.csv`.", ""]

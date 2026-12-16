@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\n  \"tag\": \"200-PT-2001C\",\n  \"fields\": {\n    \"fluid\": {\"value\": \"Natural gas\", \"evidence\": \"line_or_equipment: 200-PG-2001\"},\n    \"design_pressure_barg\": {\"value\": 12, \"evidence\": \"line_or_equipment: 200-PG-2001\"},\n    \"design_temp_degC\": {\"value\": 38, \"evidence\": \"line_or_equipment: 200-PG-2001\"},\n    \"lrv\": {\"value\": 0.0, \"evidence\": \"Vendor data book: Sensor limits -1 to 40 bar\"},\n    \"urv\": {\"value\": 10.0, \"evidence\": \"Vendor data book: Calibrated range 0 to 10 barg\"},\n    \"units\": {\"value\": \"barg\", \"evidence\": \"Vendor data book: Calibrated range 0 to 10 barg\"},\n    \"process_connection\": {\"value\": \"1/2 in NPT\", \"evidence\": \"Vendor data book: Process connection 1/2 in NPT female via 2-valve manifold\"},\n    \"wetted_material\": {\"value\": \"316L\", \"evidence\": \"Vendor data book: Wetted parts 316L\"}\n  }\n}"
+}

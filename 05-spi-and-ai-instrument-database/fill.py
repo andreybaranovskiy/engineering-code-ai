@@ -193,7 +193,7 @@ def gate(rows, proc, proposals, texts, strict=False):
 def write_changes(path, changes):
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh)
+        w = csv.writer(fh, lineterminator="\n")
         w.writerow(["tag", "field", "proposed_value", "evidence", "accepted", "reasons"])
         for c in changes:
             v = c["value"]

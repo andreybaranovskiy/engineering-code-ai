@@ -28,29 +28,29 @@ Missed: none.
 | method | cells | correct | wrong | invented | missed | blank, right | accepted wrong or invented | rejected correct |
 |---|---|---|---|---|---|---|---|---|
 | code: join on line or equipment | 60 | 57 | 0 | 0 | 0 | 3 | 0 | 0 |
-| model, run1: process-data fields | 60 | 5 | 1 | 0 | 51 | 3 | 0 | 0 |
-| model, run1: data-book fields | 100 | 10 | 0 | 0 | 80 | 10 | 0 | 0 |
-| pipeline, run1: code join + model for the data book | 160 | 67 | 0 | 0 | 80 | 13 | 0 | 0 |
+| model, run1: process-data fields | 60 | 46 | 6 | 2 | 5 | 1 | 2 | 14 |
+| model, run1: data-book fields | 100 | 79 | 11 | 1 | 0 | 9 | 6 | 22 |
+| pipeline, run1: code join + model for the data book | 160 | 136 | 11 | 1 | 0 | 12 | 6 | 22 |
 
 ### The quote check, strict against by sentence (model, all eight fields)
 
 | run | proposed | correct rejected: strict | correct rejected: by sentence | wrong or invented rejected: strict | wrong or invented rejected: by sentence |
 |---|---|---|---|---|---|
-| run1 | 16 | 9 | 0 | 1 | 1 |
+| run1 | 145 | 71 | 36 | 13 | 12 |
 
-Model: qwen2.5:7b, local, through Ollama. Answers per run: run1 2 (0 unparsable).
+Model: qwen2.5:7b, local, through Ollama. Answers per run: run1 20 (0 unparsable).
 
 ### Model verdicts per field, all runs together
 
 | field | correct | wrong | invented | missed | blank, right |
 |---|---|---|---|---|---|
-| fluid | 2 | 0 | 0 | 17 | 1 |
-| design_pressure_barg | 2 | 0 | 0 | 17 | 1 |
-| design_temp_degC | 1 | 1 | 0 | 17 | 1 |
-| lrv | 2 | 0 | 0 | 16 | 2 |
-| urv | 2 | 0 | 0 | 16 | 2 |
-| units | 2 | 0 | 0 | 16 | 2 |
-| process_connection | 2 | 0 | 0 | 17 | 1 |
-| wetted_material | 2 | 0 | 0 | 15 | 3 |
+| fluid | 16 | 0 | 0 | 3 | 1 |
+| design_pressure_barg | 17 | 0 | 1 | 2 | 0 |
+| design_temp_degC | 13 | 6 | 1 | 0 | 0 |
+| lrv | 16 | 2 | 0 | 0 | 2 |
+| urv | 10 | 8 | 0 | 0 | 2 |
+| units | 17 | 1 | 1 | 0 | 1 |
+| process_connection | 19 | 0 | 0 | 0 | 1 |
+| wetted_material | 17 | 0 | 0 | 0 | 3 |
 
 Every model cell, with its evidence and the gate's decision: `results/model_cells.csv`.
