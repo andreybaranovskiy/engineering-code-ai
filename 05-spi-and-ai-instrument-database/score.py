@@ -185,6 +185,18 @@ def main():
         line(f"pipeline, consensus of {len(runs)} runs", FIELDS, mixed, ch_mix)
     L += table
     if runs:
+        # the quote check as first written: the whole quote, character for character
+        L += ["", "### The quote check, strict against by sentence (model, all eight fields)", "",
+              "| run | proposed | correct rejected: strict | correct rejected: by sentence | "
+              "wrong or invented rejected: strict | wrong or invented rejected: by sentence |", "|---|---|---|---|---|---|"]
+        for name, r in runs.items():
+            res = {}
+            for strict in (True, False):
+                _, a = evaluate(r["props"], fill.gate(rows, proc, r["props"], texts, strict=strict), FIELDS)
+                res[strict] = (a["rejected correct"], a["rejected wrong"] + a["rejected invented"])
+            n = sum(len(v) for v in r["props"].values())
+            L.append(f"| {name} | {n} | {res[True][0]} | {res[False][0]} | {res[True][1]} | {res[False][1]} |")
+    if runs:
         r0 = next(iter(runs.values()))
         L += ["", f"Model: {r0['model']}, local, through Ollama. Answers per run: " +
               ", ".join(f"{k} {v['files']} ({v['unparsed']} unparsable)" for k, v in runs.items()) + ".", "",

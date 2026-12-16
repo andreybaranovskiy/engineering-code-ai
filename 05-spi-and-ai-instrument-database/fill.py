@@ -144,7 +144,23 @@ def flat(s):
     return " ".join(str(s).split()).lower()
 
 
-def gate(rows, proc, proposals, texts):
+def quote_ok(ev, text, strict=False):
+    """strict: the whole quote is in the source, character for character (whitespace and case aside).
+    Otherwise: a leading label such as 'Vendor data book:' is dropped, and the quote is split into sentences
+    (and at '...'); every piece must be in the source. A quote stitched from two real sentences passes;
+    a sentence that is not in the source does not."""
+    ev, text = flat(ev), flat(text)
+    if not ev:
+        return False
+    if ev in text or strict:
+        return ev in text
+    body = re.sub(r"^[a-z_ ]{3,30}:\s*", "", ev)
+    pieces = [x.strip(" .,;\"'") for x in re.split(r"(?<=\.)\s+|\.\.\.|…", body)]
+    pieces = [x for x in pieces if len(x) >= 3]
+    return bool(pieces) and all(x in text for x in pieces)
+
+
+def gate(rows, proc, proposals, texts, strict=False):
     """Decide every proposal. proposals: {tag: {field: {value, evidence}}}; texts: {tag: source text}.
     Returns a list of change rows with accepted True/False and the reasons."""
     changes = []
@@ -153,8 +169,8 @@ def gate(rows, proc, proposals, texts):
     for tag, fs in proposals.items():
         for f, p in fs.items():
             reasons = []
-            ev = p.get("evidence", "")
-            if not ev.startswith("process_data.csv: ") and (not ev.strip() or flat(ev) not in flat(texts[tag])):
+            ev = str(p.get("evidence") or "")
+            if not ev.startswith("process_data.csv: ") and not quote_ok(ev, texts[tag], strict):
                 reasons.append("evidence not found in the source")
             v = p["value"]
             if f in NUMERIC:

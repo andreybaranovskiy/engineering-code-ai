@@ -134,6 +134,14 @@ class Fill(unittest.TestCase):
                        {"100-PT-1001": "Connection 1/2 in NPT, wetted  parts 316L."})
         self.assertTrue(ch[0]["accepted"])
 
+    def test_quote_by_sentence(self):
+        src = "Item 1. 200-PT-2001A. Calibrated range 0 to 10 barg. Wetted parts 316L."
+        self.assertTrue(fill.quote_ok("Vendor data book: Wetted parts 316L.", src))
+        self.assertTrue(fill.quote_ok("Item 1. 200-PT-2001A. Wetted parts 316L.", src))
+        self.assertFalse(fill.quote_ok("Item 1. 200-PT-2001A. Wetted parts 316L.", src, strict=True))
+        self.assertFalse(fill.quote_ok("Calibrated range 0 to 16 barg.", src))
+        self.assertFalse(fill.quote_ok("", src))
+
     def test_parse_reads_nulls_as_blank(self):
         got = fill.parse('{"tag": "x", "fields": {"lrv": {"value": null, "evidence": ""}, '
                          '"units": {"value": "barg", "evidence": "0-10 barg"}}}')

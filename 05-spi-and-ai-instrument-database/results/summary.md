@@ -28,23 +28,29 @@ Missed: none.
 | method | cells | correct | wrong | invented | missed | blank, right | accepted wrong or invented | rejected correct |
 |---|---|---|---|---|---|---|---|---|
 | code: join on line or equipment | 60 | 57 | 0 | 0 | 0 | 3 | 0 | 0 |
-| model, run1: process-data fields | 60 | 0 | 0 | 0 | 57 | 3 | 0 | 0 |
-| model, run1: data-book fields | 100 | 0 | 0 | 0 | 90 | 10 | 0 | 0 |
-| pipeline, run1: code join + model for the data book | 160 | 57 | 0 | 0 | 90 | 13 | 0 | 0 |
+| model, run1: process-data fields | 60 | 5 | 1 | 0 | 51 | 3 | 0 | 0 |
+| model, run1: data-book fields | 100 | 10 | 0 | 0 | 80 | 10 | 0 | 0 |
+| pipeline, run1: code join + model for the data book | 160 | 67 | 0 | 0 | 80 | 13 | 0 | 0 |
 
-Model: None, local, through Ollama. Answers per run: run1 0 (0 unparsable).
+### The quote check, strict against by sentence (model, all eight fields)
+
+| run | proposed | correct rejected: strict | correct rejected: by sentence | wrong or invented rejected: strict | wrong or invented rejected: by sentence |
+|---|---|---|---|---|---|
+| run1 | 16 | 9 | 0 | 1 | 1 |
+
+Model: qwen2.5:7b, local, through Ollama. Answers per run: run1 2 (0 unparsable).
 
 ### Model verdicts per field, all runs together
 
 | field | correct | wrong | invented | missed | blank, right |
 |---|---|---|---|---|---|
-| fluid | 0 | 0 | 0 | 19 | 1 |
-| design_pressure_barg | 0 | 0 | 0 | 19 | 1 |
-| design_temp_degC | 0 | 0 | 0 | 19 | 1 |
-| lrv | 0 | 0 | 0 | 18 | 2 |
-| urv | 0 | 0 | 0 | 18 | 2 |
-| units | 0 | 0 | 0 | 18 | 2 |
-| process_connection | 0 | 0 | 0 | 19 | 1 |
-| wetted_material | 0 | 0 | 0 | 17 | 3 |
+| fluid | 2 | 0 | 0 | 17 | 1 |
+| design_pressure_barg | 2 | 0 | 0 | 17 | 1 |
+| design_temp_degC | 1 | 1 | 0 | 17 | 1 |
+| lrv | 2 | 0 | 0 | 16 | 2 |
+| urv | 2 | 0 | 0 | 16 | 2 |
+| units | 2 | 0 | 0 | 16 | 2 |
+| process_connection | 2 | 0 | 0 | 17 | 1 |
+| wetted_material | 2 | 0 | 0 | 15 | 3 |
 
 Every model cell, with its evidence and the gate's decision: `results/model_cells.csv`.

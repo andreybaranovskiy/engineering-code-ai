@@ -1,1 +1,17 @@
 tag,field,proposed_value,evidence,accepted,reasons
+200-PT-2001A,fluid,Natural gas,"200-PG-2001,Compressor K-200 suction,Natural gas,6.3,38,12,85",yes,
+200-PT-2001A,design_pressure_barg,12,"200-PG-2001,Compressor K-200 suction,Natural gas,6.3,38,12,85",yes,
+200-PT-2001A,design_temp_degC,85,"200-PG-2001,Compressor K-200 suction,Natural gas,6.3,38,12,85",yes,
+200-PT-2001A,lrv,0,"Items 1-3. 200-PT-2001A, 200-PT-2001B, 200-PT-2001C. Gauge pressure transmitters, compressor suction. Calibrated range 0 to 10 barg.",yes,
+200-PT-2001A,urv,10,"Items 1-3. 200-PT-2001A, 200-PT-2001B, 200-PT-2001C. Gauge pressure transmitters, compressor suction. Calibrated range 0 to 10 barg.",yes,
+200-PT-2001A,units,barg,"Items 1-3. 200-PT-2001A, 200-PT-2001B, 200-PT-2001C. Gauge pressure transmitters, compressor suction. Calibrated range 0 to 10 barg.",yes,
+200-PT-2001A,process_connection,1/2 in NPT,"Items 1-3. 200-PT-2001A, 200-PT-2001B, 200-PT-2001C. Gauge pressure transmitters, compressor suction. Process connection 1/2 in NPT female via 2-valve manifold.",yes,
+200-PT-2001A,wetted_material,316L,"Items 1-3. 200-PT-2001A, 200-PT-2001B, 200-PT-2001C. Gauge pressure transmitters, compressor suction. Wetted parts 316L.",yes,
+200-PT-2001B,fluid,Natural gas,line_or_equipment: 200-PG-2001,yes,
+200-PT-2001B,design_pressure_barg,12,line_or_equipment: 200-PG-2001,yes,
+200-PT-2001B,design_temp_degC,38,line_or_equipment: 200-PG-2001,no,"C09: design_temp_degC 38, process data 85"
+200-PT-2001B,lrv,0,Vendor data book: Calibrated range 0 to 10 barg.,yes,
+200-PT-2001B,urv,10,Vendor data book: Calibrated range 0 to 10 barg.,yes,
+200-PT-2001B,units,barg,Vendor data book: Calibrated range 0 to 10 barg.,yes,
+200-PT-2001B,process_connection,1/2 in NPT,Vendor data book: Process connection 1/2 in NPT female via 2-valve manifold.,yes,
+200-PT-2001B,wetted_material,316L,Vendor data book: Wetted parts 316L.,yes,
