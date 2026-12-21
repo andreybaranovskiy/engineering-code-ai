@@ -10,7 +10,21 @@ proposal through a gate before it may go into a change file for the tool's own i
 
 ## What it shows
 
-<!-- numbers are filled from results/summary.md when the runs are complete -->
+All numbers from `results/summary.md` (qwen2.5:7b, local, three runs, 16 and 21 Dec 2026).
+
+- **Checking (part A).** 14 rules in standard-library Python found 12 of 12 injected defects in the 37-row
+  export, with 0 false findings, and reported none of the 4 traps.
+- **Filling from the process data.** A join in code on line or equipment id filled 57 of 57 cells correctly and
+  left the 3 it could not fill blank. The model, given the same table, got 46, 41 and 44 of the 57 right.
+- **Filling from the vendor's text.** Of 100 data-book cells (90 fillable), the model got 79, 79 and 77 right, with
+  11, 11 and 13 wrong and 1, 3 and 3 invented. It converted none of the 7 ranges given in psig, kPa(g) or degF in
+  any run, and took the meter capacity for the calibrated range in every run.
+- **The gate** (the quote is in the source, and the index passes the same rules with the value applied). On the
+  pipeline of join plus model, it accepted 114, 111 and 106 correct values, let 6, 8 and 10 wrong or invented ones
+  through, and rejected 22, 25 and 28 correct ones, every one of them for its quote.
+- **The quote check** was first strict (the whole quote verbatim) and was changed, after reading run 1, to check
+  each quoted sentence. Strict would have rejected 71, 66 and 76 correct values; by sentence rejects 36, 37 and 42.
+  Both variants are in `summary.md`.
 
 ## What it is not
 

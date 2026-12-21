@@ -27,6 +27,17 @@ FIELDS = TRUTH["part_b"]["fields"]
 BOOK_FIELDS = [f for f in FIELDS if f not in fill.PROCESS_FIELDS]
 
 
+PHRASINGS = [
+    ("range in psig, kPa(g) or degF, to convert (URV)",
+     [(t, "urv") for t in ("200-PT-2002A", "200-PT-2002B", "200-PT-2002C", "200-TT-2003A", "200-TT-2003B",
+                           "200-PT-2005A", "200-PT-2005B")]),
+    ("configured range next to meter capacity (URV)", [("200-FT-2008", "urv")]),
+    ("superseded range: must stay blank (LRV, URV, units)", [("200-PT-2012", f) for f in ("lrv", "urv", "units")]),
+    ("'as item 15 except' (range, connection, material)",
+     [("200-TT-2011", f) for f in ("lrv", "urv", "units", "process_connection", "wetted_material")]),
+]
+
+
 def same(field, got, want):
     if field in fill.NUMERIC:
         try:
@@ -142,14 +153,14 @@ def main():
     fill.write_changes(RES / "changes_join.csv", ch_join)
 
     cols = ["correct", "wrong", "invented", "missed", "blank, right"]
-    table = ["| method | cells | " + " | ".join(cols) + " | accepted wrong or invented | rejected correct |",
-             "|---|---|" + "---|" * (len(cols) + 2)]
+    table = ["| method | cells | " + " | ".join(cols) + " | accepted correct | accepted wrong or invented | rejected correct |",
+             "|---|---|" + "---|" * (len(cols) + 3)]
 
     def line(name, fields, props, changes):
         b, a = evaluate(props, changes, fields)
         leak = a["wrong"] + a["invented"]
         table.append(f"| {name} | {len(CELLS) * len(fields)} | " + " | ".join(str(b[c]) for c in cols) +
-                     f" | {leak} | {a['rejected correct']} |")
+                     f" | {a['correct']} | {leak} | {a['rejected correct']} |")
         return b, a
 
     line("code: join on line or equipment", fill.PROCESS_FIELDS, join, ch_join)
@@ -200,6 +211,20 @@ def main():
                 res[strict] = (a["rejected correct"], a["rejected wrong"] + a["rejected invented"])
             n = sum(len(v) for v in r["props"].values())
             L.append(f"| {name} | {n} | {res[True][0]} | {res[False][0]} | {res[True][1]} | {res[False][1]} |")
+    if runs:
+        # the data book's deliberate phrasings (testset/make_testset.py), cell by cell
+        L += ["", "### The vendor's phrasings, per run (model cells that the phrasing decides)", "",
+              "| phrasing | cells | " + " | ".join(f"{k}: correct or blank, right" for k in runs) + " |",
+              "|---|---|" + "---|" * len(runs)]
+        for label, cells in PHRASINGS:
+            ok = []
+            for r in runs.values():
+                n = 0
+                for tag, f in cells:
+                    p = r["props"].get(tag, {}).get(f)
+                    n += verdict(f, p["value"] if p else None, CELLS[tag][f]) in ("correct", "blank, right")
+                ok.append(str(n))
+            L.append(f"| {label} | {len(cells)} | " + " | ".join(ok) + " |")
     if runs:
         r0 = next(iter(runs.values()))
         L += ["", f"Model: {r0['model']}, local, through Ollama. Answers per run: " +
