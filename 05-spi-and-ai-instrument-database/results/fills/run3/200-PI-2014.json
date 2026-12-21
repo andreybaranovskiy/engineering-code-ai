@@ -1,0 +1,4 @@
+{
+ "model": "qwen2.5:7b",
+ "raw": "{\"tag\": \"200-PI-2014\", \"fields\": {\"fluid\": null, \"design_pressure_barg\": null, \"design_temp_degC\": null, \"lrv\": null, \"urv\": null, \"units\": null, \"process_connection\": null, \"wetted_material\": null}}"
+}

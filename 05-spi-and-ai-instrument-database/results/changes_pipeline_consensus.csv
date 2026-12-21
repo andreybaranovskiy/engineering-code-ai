@@ -33,13 +33,11 @@ tag,field,proposed_value,evidence,accepted,reasons
 200-PT-2002A,design_temp_degC,175,process_data.csv: 200-PG-2002,yes,
 200-PT-2002B,lrv,0,"Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig.",yes,
 200-PT-2002B,urv,870,"Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig.",yes,
-200-PT-2002B,units,barg,,no,evidence not found in the source
 200-PT-2002B,process_connection,1/2 in NPT,"Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig. Connection 1/2 in NPT.",yes,
 200-PT-2002B,wetted_material,Alloy C-276,"Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig. Diaphragm and process flange Alloy C-276.",yes,
 200-PT-2002B,fluid,Natural gas,process_data.csv: 200-PG-2002,yes,
 200-PT-2002B,design_pressure_barg,55,process_data.csv: 200-PG-2002,yes,
 200-PT-2002B,design_temp_degC,175,process_data.csv: 200-PG-2002,yes,
-200-PT-2002C,lrv,0,"Items 4-6 (200-PT-2002A/B/C), discharge pressure: Range 0-870 psig.",yes,
 200-PT-2002C,units,barg,,no,evidence not found in the source
 200-PT-2002C,process_connection,1/2 in NPT,"Items 4-6 (200-PT-2002A/B/C), discharge pressure: Connection 1/2 in NPT.",no,evidence not found in the source
 200-PT-2002C,wetted_material,Alloy C-276,"Items 4-6 (200-PT-2002A/B/C), discharge pressure: Diaphragm and process flange Alloy C-276.",no,evidence not found in the source

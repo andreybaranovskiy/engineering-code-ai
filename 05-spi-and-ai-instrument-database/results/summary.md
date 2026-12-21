@@ -34,8 +34,11 @@ Missed: none.
 | model, run2: process-data fields | 60 | 41 | 9 | 2 | 7 | 1 | 0 | 12 |
 | model, run2: data-book fields | 100 | 79 | 11 | 3 | 0 | 7 | 8 | 25 |
 | pipeline, run2: code join + model for the data book | 160 | 136 | 11 | 3 | 0 | 10 | 8 | 25 |
-| model, same value in all 2 runs: data-book fields | 100 | 78 | 9 | 1 | 3 | 9 | 6 | 21 |
-| pipeline, consensus of 2 runs | 160 | 135 | 9 | 1 | 3 | 12 | 6 | 21 |
+| model, run3: process-data fields | 60 | 44 | 7 | 0 | 6 | 3 | 0 | 14 |
+| model, run3: data-book fields | 100 | 77 | 13 | 3 | 0 | 7 | 10 | 28 |
+| pipeline, run3: code join + model for the data book | 160 | 134 | 13 | 3 | 0 | 10 | 10 | 28 |
+| model, same value in all 3 runs: data-book fields | 100 | 76 | 9 | 1 | 5 | 9 | 6 | 20 |
+| pipeline, consensus of 3 runs | 160 | 133 | 9 | 1 | 5 | 12 | 6 | 20 |
 
 ### The quote check, strict against by sentence (model, all eight fields)
 
@@ -43,20 +46,21 @@ Missed: none.
 |---|---|---|---|---|---|
 | run1 | 145 | 71 | 36 | 13 | 12 |
 | run2 | 145 | 66 | 37 | 21 | 17 |
+| run3 | 144 | 76 | 42 | 16 | 13 |
 
-Model: qwen2.5:7b, local, through Ollama. Answers per run: run1 20 (0 unparsable), run2 20 (0 unparsable).
+Model: qwen2.5:7b, local, through Ollama. Answers per run: run1 20 (0 unparsable), run2 20 (0 unparsable), run3 20 (0 unparsable).
 
 ### Model verdicts per field, all runs together
 
 | field | correct | wrong | invented | missed | blank, right |
 |---|---|---|---|---|---|
-| fluid | 28 | 1 | 0 | 9 | 2 |
-| design_pressure_barg | 33 | 2 | 2 | 3 | 0 |
-| design_temp_degC | 26 | 12 | 2 | 0 | 0 |
-| lrv | 32 | 4 | 1 | 0 | 3 |
-| urv | 20 | 16 | 1 | 0 | 3 |
-| units | 34 | 2 | 2 | 0 | 2 |
-| process_connection | 38 | 0 | 0 | 0 | 2 |
-| wetted_material | 34 | 0 | 0 | 0 | 6 |
+| fluid | 43 | 2 | 0 | 12 | 3 |
+| design_pressure_barg | 48 | 3 | 2 | 6 | 1 |
+| design_temp_degC | 40 | 17 | 2 | 0 | 1 |
+| lrv | 47 | 7 | 2 | 0 | 4 |
+| urv | 30 | 24 | 2 | 0 | 4 |
+| units | 50 | 4 | 3 | 0 | 3 |
+| process_connection | 57 | 0 | 0 | 0 | 3 |
+| wetted_material | 51 | 0 | 0 | 0 | 9 |
 
 Every model cell, with its evidence and the gate's decision: `results/model_cells.csv`.
