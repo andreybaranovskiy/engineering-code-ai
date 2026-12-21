@@ -10,6 +10,7 @@ Articles: published every 4 weeks at [andreybaranovskiy.com/articles](https://an
 | 02 | LLMs reading P&IDs and datasheets: a measured test | [`02-llms-reading-pids-and-datasheets`](02-llms-reading-pids-and-datasheets) | 7 Nov 2026 |
 | 03 | Retrieval for engineers: a project knowledge base that cites the clause | [`03-retrieval-for-engineers`](03-retrieval-for-engineers) | 27 Nov 2026 |
 | 04 | Where an LLM may sit in the IEC 61511 lifecycle, and where it must not | [`04-llm-in-the-iec-61511-lifecycle`](04-llm-in-the-iec-61511-lifecycle) | 9 Dec 2026 |
+| 05 | SPI and AI: checking and filling the instrument database from outside the tool | [`05-spi-and-ai-instrument-database`](05-spi-and-ai-instrument-database) | 30 Jan 2027 |
 
 ## Tools
 
